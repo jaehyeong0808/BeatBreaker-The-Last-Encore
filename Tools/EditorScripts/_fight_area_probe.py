@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Where things are around the Kane / Eve fights (editor world).
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
@@ -29,3 +30,4 @@ for lab in sorted(acts):
     l = acts[lab].get_actor_location()
     if 10300 < l.x < 11800 and -900 < l.y < 900 and ("Camera" in acts[lab].get_class().get_name() or "StandIn" in lab or "Target" in lab or "Spot" in lab and "Light" not in acts[lab].get_class().get_name()):
         p(lab)
+# [AI] 끝

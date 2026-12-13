@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # Precise beat phase by epoch folding (Blender python): -- file.wav bpm [file.wav bpm ...]
 # Low-pass (kick) envelope at 1 ms, folded modulo the beat period over the whole track.
 # Prints the attack time (50% rise before the folded peak) of the first beat, for beat-clock FirstBeat.
@@ -33,3 +34,4 @@ for path, bpm in zip(args[0::2], args[1::2]):
             i -= 1
         attack = (i % bins) / 1000.0
         print("FOLD %s %s bpm %.2f period %.4f  peak %.3f  attack %.3f  contrast %.2f" % (path.split("\\")[-1], name, bpm, period / 1000, pk / 1000.0, attack, fold[pk] / max(base, 1e-6)))
+# [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Debug: collision of L_E meshes that may block the player (signs over the shortcut / control-room stairs, drum kit).
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
@@ -25,3 +26,4 @@ for a in eas.get_all_level_actors():
         nprim = -1
     print("%-40s %-40s prof=%-18s %s simple=%d size %5.0fx%5.0fx%4.0f at (%6.0f,%6.0f,%5.0f)" % (
         lab[:40], m.get_name()[:40], smc.get_collision_profile_name(), flag, nprim, 2 * e.x, 2 * e.y, 2 * e.z, o.x, o.y, o.z))
+# [AI] 끝

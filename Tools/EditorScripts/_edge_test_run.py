@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, builtins, math
 # Finale stage edge test: start Fight_Final, push Leon toward the audience (-X) by walking and dashing for SECS,
 # log his position and whether there is floor under him. CMD: start | stat.
@@ -51,3 +52,4 @@ else:
     print("\n".join(st["log"][-30:]))
     print("min x %.0f (stage lip ~10519 at the stairs, ~10590 beside them)" % st["minx"])
     st["f"].force_win()
+# [AI] 끝

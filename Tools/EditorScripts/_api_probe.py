@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 for c in [unreal.IKRigController, unreal.IKRetargeterController, unreal.IKRetargetBatchOperation]:
     print("==", c.__name__)
@@ -8,3 +9,4 @@ for c in [unreal.IKRigController, unreal.IKRetargeterController, unreal.IKRetarg
             except Exception:
                 doc = ""
             print("  ", n, "::", doc.strip().split("\n")[0][:170])
+# [AI] 끝

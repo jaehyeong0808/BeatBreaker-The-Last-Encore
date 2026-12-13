@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # BeatBreaker beat fights (2026-12-04): Kane (Damage, 2 songs) and Eve (Restore, 3 sections) as ABBBeatFight actors.
 # Re-runnable: deletes the "Fight4" outliner folder in L_E_Backstage and builds it again; edits the old actions in place.
 #  - Act_KanePush / Act_EveS1..3 no longer start music or kick loops (the fight owns the music).
@@ -260,3 +261,4 @@ for lab in ("Spot_KaneFight", "Spot_EveFight1", "Spot_EveFight2", "Spot_EveFight
 
 les.save_all_dirty_levels()
 print("FIGHT4 placed", [a.get_actor_label() for a in eas.get_all_level_actors() if str(a.get_folder_path()) == FOLDER])
+# [AI] 끝

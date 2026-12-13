@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # (2026-12-12 feedback 7, user screenshot: small things floating in the archive room.)
 # Cause: archive_props_scale_1212 shrank the desk (x0.654) and moved the story props / cables that sat on it, but those
@@ -140,3 +141,4 @@ rebuild("BB_CR_04_CABLES_WEAR", [(DESK_TOP_BOX, P_DESK), (RACK_BOX, P_RACK)])
 if not DRY:
     les.save_current_level()
 print("done")
+# [AI] 끝

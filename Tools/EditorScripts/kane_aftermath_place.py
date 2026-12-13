@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # Cutscene 04 (흐름 7장 끝 "케인전 이후 기록실로") in L_E_Backstage — re-runnable. Plan approved 2026-12-12.
 #   fight won -> red lights go out one by one, shutters roll up -> Kane sinks to one knee -> Leon walks over and plays
 #   the recording on his phone -> longer flashback (alarm, "리온, 제어 장치에서 손 떼!") -> Eve's memo -> Kane looks up
@@ -403,3 +404,4 @@ for lab in ("Act_KaneFinisher", "Act_KaneToArchive"):
 
 les.save_current_level()
 print("CS04 placed:", len(L), "lines,", sum(len(l.get_editor_property("cues")) for l in L), "cues; Kane faces", round(FACE["K_Kneel"]), "Leon", round(LEON_FACE))
+# [AI] 끝

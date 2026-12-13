@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Debug: top-down height map (first hit below ZTOP, ceilings ignored) to find stairs. Cell = hit Z / 40 as 0-9,A-Z.
 w = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world()
@@ -21,3 +22,4 @@ while x >= X0:
         y += STEP
     print("%6d %s" % (x, row))
     x -= STEP
+# [AI] 끝

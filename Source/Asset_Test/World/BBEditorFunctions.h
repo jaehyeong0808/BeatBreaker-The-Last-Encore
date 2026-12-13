@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 에디터용 보조 함수(골반 높이 보정 등) 코드 초안 생성 후 팀원이 수정
 #pragma once
 
 #include "CoreMinimal.h"
@@ -23,3 +24,4 @@ public:
 	UFUNCTION(BlueprintCallable, Category = "BB|Editor")
 	static int32 UseMeshProportions(USkeleton* Skeleton, FName RootBone, FName HipsBone);
 };
+// [AI] 끝

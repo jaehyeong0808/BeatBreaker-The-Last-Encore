@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Where is music played: AmbientSound actors + BBFlagAction/BBSceneDirector music in the lobby / plaza / backstage maps.
 les = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
@@ -26,3 +27,4 @@ for m in ("L_A_EntrancePlaza", "L_B_Lobby", "L_E_Backstage"):
                     except Exception:
                         pass
                 print(m, c, a.get_actor_label(), p, v.get_name(), extra)
+# [AI] 끝

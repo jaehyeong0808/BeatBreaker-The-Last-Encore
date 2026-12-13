@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, os
 # (2026-12-13, handover 63) Eve's monitor shows the record restoring during the Eve fight (user request):
 #   eve_s1 (fight starts)  -> the monitor switches to the timeline (CS07_Screen_Timeline; the reunion scene left "Safety" on it)
@@ -74,3 +75,4 @@ action("Act_RestoreMark2", "eve_s2_done", [OVER[1]], [OVER[0]])
 action("Act_RestoreMark3", "eve_s3_done", [OVER[2]], [OVER[1]])
 les.save_current_level()
 print("restore marks: 3 overlays + 4 actions")
+# [AI] 끝

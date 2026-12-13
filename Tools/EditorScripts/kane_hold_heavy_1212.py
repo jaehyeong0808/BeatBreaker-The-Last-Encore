@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, math, sys, importlib
 # (2026-12-12 feedback 6, user: "케인이 몸으로 받칠때 좀더 무겁게 힘줘서 받치고 있단걸 보여주도록")
 # Rebuilds BB_Kane_HoldGear (same name: the scene cues keep working) as a heavy brace, on MM_Idle_Mixamo with IK:
@@ -155,3 +156,4 @@ clip.write(frames, names, "Kane heavy hold")
 T = math.radians(TILT)
 s0 = (CONTACT_H + HALF * math.sin(T)) / math.cos(T)
 print("TOWER BASE FORWARD OF KANE %.1f" % (CONTACT_FWD + 2.0 + s0 * math.sin(T) + HALF * math.cos(T)))
+# [AI] 끝

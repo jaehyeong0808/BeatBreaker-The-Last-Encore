@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Natural ground speed of the locomotion clips: root (or hips) travel over one loop / length,
 # plus planted-foot speed relative to the root (stride speed) when the root is locked.
@@ -32,3 +33,4 @@ for n in ("MF_Unarmed_Walk_Fwd_Mixamo", "MF_Unarmed_Jog_Fwd_Mixamo", "MF_Unarmed
     print("%-30s len %.3f root %s d=(%.1f,%.1f,%.1f) hips d=(%.1f,%.1f) | planted toe speed %.0f cm/s (n=%d, dx %.0f dy %.0f) toe low z %.1f hips z %.1f" % (
         n, L, root, r1.x - r0.x, r1.y - r0.y, r1.z - r0.z, h1.x - h0.x, h1.y - h0.y, avg, len(sp),
         sum(s[1] for s in sp) / max(len(sp), 1), sum(s[2] for s in sp) / max(len(sp), 1), lo, h0.z))
+# [AI] 끝

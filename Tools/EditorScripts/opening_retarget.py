@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 D = "/Game/BeatBreaker/Cutscene/Opening/TeamRig"
 eal = unreal.EditorAssetLibrary
@@ -30,3 +31,4 @@ eal.save_asset(D + "/IK_RionTeam"); eal.save_asset(D + "/" + name)
 anim = unreal.EditorAssetLibrary.find_asset_data(D + "/SK_RionTeam_Anim")
 res = unreal.IKRetargetBatchOperation.duplicate_and_retarget([anim], src_mesh, tgt_mesh, rtg, "", "", "", "_Leon", False, True)
 print("retargeted", [str(r.package_name) for r in res])
+# [AI] 끝

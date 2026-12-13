@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, math
 # 2026-12-06 (30장): the zoom-in of the poster spots (29장) on the other inspect spots of L_B / L_E.
 # Each spot gets a close-up camera (in the spot's own level, the target kept above the subtitle box) and its
@@ -87,3 +88,4 @@ for job in JOBS:
 for lv in ("L_B_Lobby", "L_E_Backstage"):
     les.set_current_level_by_name(lv)
     print("saved", lv, les.save_current_level())
+# [AI] 끝

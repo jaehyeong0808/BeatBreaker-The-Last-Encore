@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 sm = unreal.load_asset("/Game/BB_Layout/BB_Backstage_Layout/StaticMeshes/BB_02___Fittings_and_signage_001")
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
@@ -15,3 +16,4 @@ for i in range(md.get_vertex_count()):
 print("verts near robot (local)", cnt, sample)
 t = md.get_triangle_vertices(unreal.TriangleID(0))
 print("tri0 verts", [v.id_value for v in t])
+# [AI] 끝

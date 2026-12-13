@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 LEVEL = "/Game/BeatBreaker/Maps/L_B_Lobby"
 TOOLS = r"C:\Users\USER\Documents\Unreal Projects\Asset_Test\Tools\ZoneA"
@@ -162,3 +163,4 @@ ps = eas.spawn_actor_from_class(unreal.PlayerStart, unreal.Vector(3800, 0, 120),
 ps.set_folder_path("B")
 les.save_current_level()
 print("actors:", len(eas.get_all_level_actors()))
+# [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, os
 # (2026-12-13, handover 63) The ending after the 2-on-1, staged on OUR stage (user: the teammates' ending video was rendered in
 # another program and its stage looked different; it comes straight after the 2-on-1, so stage and props must be the same).
@@ -285,3 +286,4 @@ fe.set_editor_property("lights_off", [])
 fe.set_editor_property("light_fade_time", 1.2)
 les.save_current_level()
 print("ending (engine): %d lines, %.1f s; poster normal (%.2f,%.2f,%.2f)" % (len(END), sum(l.get_editor_property("duration") for l in END), nrm.x, nrm.y, nrm.z))
+# [AI] 끝

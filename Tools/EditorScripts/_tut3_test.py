@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, math
 # PIE (L_E), 2026-12-07 v3: plays the rehearsal (8 stages now, stage 6 = R ENCORE) by itself and logs TUT3 ...
 # Also checks the gating: in stage 1 (attack practice) it presses right-click and Q once; Leon must not dash
@@ -112,3 +113,4 @@ def tick(dt):
 
 st["h"] = unreal.register_slate_post_tick_callback(tick)
 print("TUT3 armed")
+# [AI] 끝

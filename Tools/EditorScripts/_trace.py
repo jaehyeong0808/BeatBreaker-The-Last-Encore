@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, math
 # Line traces from the viewport camera over a small grid of directions; prints what each hits.
 w = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world()
@@ -15,3 +16,4 @@ for dp in __PITCHES__:
             print("dp %5.1f dy %5.1f -> %s / %s at %s fi %s" % (dp, dy, a.get_actor_label() if a else None, c.get_name() if c else None, t[5], t[15]))
         else:
             print("dp %5.1f dy %5.1f -> nothing" % (dp, dy))
+# [AI] 끝

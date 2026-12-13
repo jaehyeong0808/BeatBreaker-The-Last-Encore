@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # Door push pass (2026-12-04): L_B HallDoor_Auto opens only when Leon is right at the door and he pushes it open.
 les = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
@@ -19,3 +20,4 @@ for a in eas.get_all_level_actors():
             print("box", e)
         print("HallDoor_Auto set")
 les.save_all_dirty_levels()
+# [AI] 끝

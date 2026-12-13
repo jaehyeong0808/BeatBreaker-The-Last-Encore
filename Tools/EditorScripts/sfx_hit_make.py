@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, wave, struct, math, random, os
 # Makes the beat-hit sounds (synthesised here, no outside assets) and imports them to /Game/BeatBreaker/Audio/Sfx.
 #   SW_BB_Hit      PERFECT / GOOD: low thump + snap ("타격음")
@@ -55,3 +56,4 @@ for name, path in paths.items():
 unreal.AssetToolsHelpers.get_asset_tools().import_asset_tasks(tasks)
 for t in tasks:
     print("imported", list(t.get_editor_property("imported_object_paths")))
+# [AI] 끝

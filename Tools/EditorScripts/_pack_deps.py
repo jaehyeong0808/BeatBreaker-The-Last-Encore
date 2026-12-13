@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, os
 # Which /Game packages the game really needs: start from everything in BeatBreaker + BB_Layout + paths named in C++/Config,
 # follow hard + soft package dependencies. Writes Saved\pack_list.txt (one package per line) and prints sizes per top folder.
@@ -44,3 +45,4 @@ open(os.path.join(unreal.Paths.convert_relative_path_to_full(unreal.Paths.projec
 print("packages", len(lines), "total MB %.0f" % (tot / 1048576.0))
 for k, v in sorted(by.items(), key=lambda t: -t[1]):
     print("  %-30s %8.0f MB" % (k, v / 1048576.0))
+# [AI] 끝

@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 전투 HUD(판정 표시·게이지·점수·공연 평가) 코드 초안 생성 후 팀원이 수정
 // BeatBreaker fight HUD (2026-12-04). Built in C++ (no widget blueprint), reads everything from ABBBeatFight each frame.
 //  - Top-left (2026-12-05): Leon's health as a VOLUME METER - 20 level segments that jump with the beat like an
 //    equalizer (Leon's health = how loud his part still plays), hits knock segments out (white, then dark),
@@ -181,3 +182,4 @@ private:
 	void RebuildKeys(class UHorizontalBox* Row, const TArray<FString>& Keys, TArray<TObjectPtr<UBorder>>& Boxes, TArray<TObjectPtr<UTextBlock>>& Texts, int32 FontSize);
 	void TickKeys(const ABBBeatFight* F, const TArray<FString>& Keys, TArray<TObjectPtr<UBorder>>& Boxes, TArray<TObjectPtr<UTextBlock>>& Texts);
 };
+// [AI] 끝

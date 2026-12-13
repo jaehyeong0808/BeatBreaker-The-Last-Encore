@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 param([string]$Start = "None", [double]$Secs = 3.0, [double]$Right = 0.0, [string]$Tune = "None")
 # Tune = "accel,friction,turnrate,braking" applied to the PIE pawn before the run (or None).
 # Usage (PIE running): move_probe.ps1 "13250,1118,340,180" 3 0   -> holds W (and Right) and prints the log.
@@ -11,3 +12,4 @@ function Send-Probe($cmd) {
 Send-Probe "start"
 Start-Sleep -Seconds ([int][Math]::Ceiling($Secs + 1.5))
 Send-Probe "stat"
+# [AI] 끝

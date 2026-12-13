@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 w = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world()
 def sw(s, e, r=34, hh=88):
@@ -15,3 +16,4 @@ tests = [
 ]
 for n, a, b in tests:
     print("%-24s %s" % (n, sw(a, b)))
+# [AI] 끝

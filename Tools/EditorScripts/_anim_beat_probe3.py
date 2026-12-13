@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Debug: foot landing times of Hip_Hop_Dancing and the best beat phase for a 0.6 s beat (100 BPM in the source anim).
 opt = unreal.AnimPoseEvaluationOptions()
@@ -30,3 +31,4 @@ for period in (0.6, 0.3, 1.2):
         if best is None or err < best[1]:
             best = (ph, err)
     print("period", period, "best phase %.2f mean err %.3f" % best)
+# [AI] 끝

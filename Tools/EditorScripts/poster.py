@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 SRC = r"C:\Users\USER\AppData\Local\Temp\claude\bfdcaf334104ec5b\0a1f67e4-3f2b-454a-a217-70f08b349979\scratchpad\T_Poster_ECHO_Graffiti.png"
 DST = "/Game/BeatBreaker/Posters"
@@ -37,3 +38,4 @@ p.static_mesh_component.set_material(0, unreal.EditorAssetLibrary.load_asset(mpa
 p.static_mesh_component.set_collision_profile_name("NoCollision")
 unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).save_current_level()
 print("poster placed", tex.blueprint_get_size_x(), tex.blueprint_get_size_y())
+# [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Opening flow test (PIE on L_A). Steps separated by ';':
 #   state | start (title 게임 시작) | settings | play (phone: play file) | confirm (opening cutscene or phone: 확인) | skip (title+phone -> play)
@@ -47,3 +48,4 @@ for step in [s.strip() for s in STEPS.split(";") if s.strip()]:
         pc.set_control_rotation(unreal.Rotator(0, -8, yaw)); print("tp", step[3:])
     else:
         print("unknown", step)
+# [AI] 끝

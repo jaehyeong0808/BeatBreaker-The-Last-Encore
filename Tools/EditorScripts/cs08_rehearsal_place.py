@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, math
 # (2026-12-13, handover 63) The rehearsal start (Spot_RehearsalStart -> flag rehearsal_start -> Act_RehearsalStart) as an animated cutscene.
 # Before: 7 subtitle lines over the player camera. Now (same words):
@@ -219,3 +220,4 @@ rs.set_editor_property("light_stagger", 0.35)
 les.save_current_level()
 print("rehearsal start %d lines / %d cues, %.1f s, eve walk %.1f s" % (len(RS), sum(len(l.get_editor_property("cues")) for l in RS),
       sum(l.get_editor_property("duration") for l in RS), walk_t))
+# [AI] 끝

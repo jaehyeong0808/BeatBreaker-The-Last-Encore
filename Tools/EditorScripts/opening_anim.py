@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # Opening cutscene animation for Rion (cutscene 01 "이브의 메시지", 2026-12-10).
 # Base = MM_Idle_Mixamo (breathing, loops every 7.567 s). The left arm + fingers blend into the teammate's
 # phone-holding pose (A_Rion_PhoneRef_Leon, retargeted from the Blender file) with eased weights, the head
@@ -219,3 +220,4 @@ ctrl.close_bracket(False)
 eal.save_asset(DST)
 print("saved", DST, "len", seq.get_play_length(), "failed", bad)
 print("TIMES hold_start=%.3f lower_start=%.3f total=%.3f idle_len=%.4f" % (HOLD_START, LOWER_START, TOTAL, IDLE_LEN))
+# [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Dump story actors (flag actions, triggers, interact spots, markers) of the open map whose label matches KEYS.
 KEYS = __KEYS__
@@ -47,3 +48,4 @@ for a in unreal.GameplayStatics.get_all_actors_of_class(w, unreal.Actor):
     print("   " + " | ".join(out))
     for l in ls[:6]:
         print("     > " + l)
+# [AI] 끝

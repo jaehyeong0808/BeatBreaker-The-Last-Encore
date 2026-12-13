@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, math, os
 # (2026-12-13, handover 61) Flow file section 10, between the Eve fight and the 2-on-1:
 #   "기록 대조 완료" -> the teammates' accident video (3 years ago, full screen) -> black -> Kane gets up from the drums,
@@ -353,3 +354,4 @@ les.save_current_level()
 print("record replay %d lines, reconcile %d lines / %d cues, %.1f s" % (len(REC), len(RC), sum(len(l.get_editor_property("cues")) for l in RC),
       sum(l.get_editor_property("duration") for l in RC)))
 print("L", L, "KS", KS, "E1", E1, "EJ (%.0f,%.0f)" % EJ, "pa (%.2f,%.2f)" % pa)
+# [AI] 끝

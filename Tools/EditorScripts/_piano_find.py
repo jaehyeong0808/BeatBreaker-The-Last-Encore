@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Find piano-like actors in the open map and report transform, bounds, mesh.
 w = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world()
@@ -25,3 +26,4 @@ for a in unreal.GameplayStatics.get_all_actors_of_class(w, unreal.BBBeatFight):
             print(a.get_actor_label(), p, v.get_actor_label() if v else None, v.get_actor_location() if v else None)
         except Exception as ex:
             pass
+# [AI] 끝

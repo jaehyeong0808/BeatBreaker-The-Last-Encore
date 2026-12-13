@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # pose the archive scene in PIE: Leon stand-in + Kane at their terminal marks; flashback figures staged
 w = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_game_world()
@@ -31,3 +32,4 @@ elif MODE == "fb":
 elif MODE == "fb2":
     pose("FB_Leon", "CS04_FB_M_LeonPanel", "Story/CS03/MX_L_LookDown", 2.4)
 print("posed", MODE)
+# [AI] 끝

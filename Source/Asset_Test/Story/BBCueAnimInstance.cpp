@@ -1,4 +1,5 @@
-﻿#include "Story/BBCueAnimInstance.h"
+﻿// [AI: Claude, ChatGPT] 시작 - 컷씬 큐 애니메이션 재생용 AnimInstance 코드 초안 생성 후 팀원이 수정
+#include "Story/BBCueAnimInstance.h"
 
 #include "Animation/AnimMontage.h"
 #include "Animation/AnimSequence.h"
@@ -204,3 +205,4 @@ void UBBCueAnimInstance::Hold(USkeletalMeshComponent* Mesh, float Pos)
 	Mesh->SetPosition(Pos, false);
 	Mesh->Stop();
 }
+// [AI] 끝

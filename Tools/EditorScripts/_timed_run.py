@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Test: press Tab (skip) now, then take UI screenshots ("shot showui") at the given seconds afterwards (in-game timing).
 SHOTS = [3.2, 3.9, 4.6, 5.3, 6.0]
@@ -15,3 +16,4 @@ def tick(dt):
     if st["i"] >= len(SHOTS):
         unreal.unregister_slate_post_tick_callback(st["h"])
 st["h"] = unreal.register_slate_post_tick_callback(tick)
+# [AI] 끝

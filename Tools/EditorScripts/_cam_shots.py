@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, builtins
 # PIE: cut to each camera in CAMS (labels, comma separated) for 0.6 s and take a "shot showui". Hides the player.
 CAMS = [c.strip() for c in "__CAMS__".split(",") if c.strip()]
@@ -32,3 +33,4 @@ def tick(dt):
 
 st["h"] = unreal.register_slate_post_tick_callback(tick)
 print("cam shots", CAMS, "missing", [c for c in CAMS if c not in by])
+# [AI] 끝

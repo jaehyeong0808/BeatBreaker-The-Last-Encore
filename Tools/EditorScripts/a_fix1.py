@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 les = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
@@ -11,3 +12,4 @@ top = eas.spawn_actor_from_object(mesh, unreal.Vector(1000, 1800, 290), unreal.R
 top.set_folder_path("A/Props/Boundary")
 les.save_current_level()
 print("moved", moved)
+# [AI] 끝

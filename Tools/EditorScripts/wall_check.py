@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 w = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world()
 for name, a, b in (("from corridor west toward hole", (10220, 600, 230), (9980, 600, 230)),
@@ -9,3 +10,4 @@ for name, a, b in (("from corridor west toward hole", (10220, 600, 230), (9980, 
         t = h.to_tuple() if h else None
         hit = t is not None and t[0]
         print("%-38s z=%d : %s" % (name, z, ("blocked at (%.0f, %.0f) by %s" % (t[4].x, t[4].y, t[9].get_actor_label() if t[9] else "?")) if hit else "OPEN"))
+# [AI] 끝

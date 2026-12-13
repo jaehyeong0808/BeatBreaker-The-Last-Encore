@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Resave the ABP so it points at Retargeted/* directly, then remove the /Game root redirectors left by the move
 eal = unreal.EditorAssetLibrary
@@ -18,3 +19,4 @@ else:
     for r in reds:
         print("delete", r.package_name, eal.delete_asset(str(r.package_name)))
 print("abp deps", [str(d) for d in ar.get_dependencies(DEST + "/ABP_Unarmed_Mixamo", unreal.AssetRegistryDependencyOptions()) if "Mixamo" in str(d)])
+# [AI] 끝

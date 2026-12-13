@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import bpy, sys, os
 # (2026-12-12) Crowd characters: clean the poly.pizza glb for Unreal. Every file carries a stray unparented 2 m
 # "Icosphere" mesh, which the UE import merged into the skeletal mesh (giant shapes over the whole stage).
@@ -34,3 +35,4 @@ for o in list(bpy.data.objects):
 bpy.ops.export_scene.gltf(filepath=dst, export_format="GLB", export_animations=True, export_animation_mode="ACTIONS",
                           export_force_sampling=True, export_skins=True, export_def_bones=False)
 print("EXPORTED", dst, os.path.getsize(dst))
+# [AI] 끝

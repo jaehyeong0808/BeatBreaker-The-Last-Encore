@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 param([string]$Name, [int]$Count = 1, [int]$X0 = 506, [int]$Y0 = 144, [int]$X1 = 2130, [int]$Y1 = 923)
 # Crops the newest editor screenshots ("shot showui" = whole editor window, 2576x1408 on the home PC) to the game
 # viewport and saves them as Saved\Captures\light\<Name>.png (<Name>_1.png ... when Count > 1).
@@ -16,3 +17,4 @@ foreach ($f in $files) {
     $crop.Dispose(); $bmp.Dispose()
     Write-Output "$out  $($rect.Width)x$($rect.Height)"
 }
+# [AI] 끝

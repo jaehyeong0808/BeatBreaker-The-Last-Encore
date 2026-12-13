@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # 2026-12-05: Eve's live link screen sits inside the archive CRT (not on the floating "LIVE LINK" sign in front of it).
 #  - The sign panel + its lettering are slots 18 / 19 of BB_02___Fittings_and_signage_001 (merged Nanite mesh; the same
@@ -76,3 +77,4 @@ scr.set_editor_property("relative_scale3d", unreal.Vector(0.78, 1.30, 1.0))
 acts["LiveLink_ScreenCover"].set_actor_hidden_in_game(True)
 les.save_current_level()
 print("LIVEMON fit", mon.get_actor_location(), scr.relative_scale3d)
+# [AI] 끝

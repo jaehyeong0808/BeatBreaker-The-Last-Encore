@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 # Route test with every story door open (all flags of stage 1+2 set). Start points avoid the walled hole at x 10000-10150, y 450-750.
 $d = Split-Path $MyInvocation.MyCommand.Path
 $tests = @(
@@ -21,3 +22,4 @@ foreach ($t in $tests) {
   "{0,-40} {1,-26} expect {2}" -f $t[0], $r.Trim(), $t[3]
 }
 & "$d\pie.ps1" stop | Out-Null
+# [AI] 끝

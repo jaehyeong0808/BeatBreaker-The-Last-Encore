@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 # Temporarily scale a material instance's EmissiveFactor (not saved). ARG "MatName=scale" or "MatName=restore"
 import unreal, builtins
 ARG = "BB___Archive_clearance=restore"
@@ -16,3 +17,4 @@ unreal.MaterialEditingLibrary.update_material_instance(mi)
 print(name, "emissive x", s, "path", mi.get_path_name())
 # list parent's scalar params once for reference
 print("scalars:", [str(p) for p in unreal.MaterialEditingLibrary.get_scalar_parameter_names(mi)])
+# [AI] 끝

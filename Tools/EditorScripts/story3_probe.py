@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 w = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world()
 TQ = unreal.TraceTypeQuery.TRACE_TYPE_QUERY1
@@ -25,3 +26,4 @@ for x in range(9000, 8100, -60):
     print("%5d  " % x + " ".join(row))
 for lab in ("MK_KaneSpawn", "MK_EveSpawn", "MK_BB_EvePosition", "MK_BB_LastEncoreStart"):
     pass
+# [AI] 끝

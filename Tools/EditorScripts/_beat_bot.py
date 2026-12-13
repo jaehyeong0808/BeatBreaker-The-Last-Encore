@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Test: during PIE press attack COUNT times every PERIOD seconds (in-game timing, no remote-call delay),
 # and take UI screenshots ("shot showui") SHOT_DELAY after the presses listed in SHOTS.
@@ -23,3 +24,4 @@ def tick(dt):
         unreal.unregister_slate_post_tick_callback(st["h"])
 st["h"] = unreal.register_slate_post_tick_callback(tick)
 print("beat bot", PERIOD, COUNT, SHOTS)
+# [AI] 끝

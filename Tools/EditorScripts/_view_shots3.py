@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, builtins
 # Editor (no PIE): move the level viewport to each (from, look_at) and take "HighResShot 1280x720".
 VIEWS = [
@@ -33,3 +34,4 @@ def tick(dt):
 
 st["h"] = unreal.register_slate_post_tick_callback(tick)
 print("views", len(VIEWS))
+# [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # 12-04: backstage spine worklight -> 40% + warm (choice D)
 import unreal
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
@@ -11,3 +12,4 @@ for a in eas.get_all_level_actors():
         print("worklight", old, "->", c.get_editor_property("intensity"), "level:", a.get_level().get_path_name())
 ok = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).save_all_dirty_levels()
 print("saved dirty levels:", ok)
+# [AI] 끝

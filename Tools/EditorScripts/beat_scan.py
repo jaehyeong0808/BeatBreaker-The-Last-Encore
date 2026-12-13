@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # Blender headless: fine BPM scan by beat clarity (kick energy on the beat vs between beats) for one WAV, over a time range.
 # blender -b --factory-startup --python Tools\ZoneA\beat_scan.py -- file.wav [t0 t1]
 import sys, wave
@@ -44,3 +45,4 @@ for bpm in np.arange(80.0, 180.0, 0.05):
 res.sort(reverse=True)
 for r, bpm, ph in res[:8]:
     print("SCAN %s bpm %.2f phase %.3f clarity %.2f" % (path.split("\\")[-1], bpm, ph, r))
+# [AI] 끝

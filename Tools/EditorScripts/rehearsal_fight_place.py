@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # BeatBreaker practice-robot rehearsal (2026-12-05), 흐름 5 전투 튜토리얼, as a real ABBBeatFight in tutorial mode.
 # Re-runnable: deletes the "Fight5" outliner folder in L_E_Backstage and builds it again; edits the story spots in place.
 #  - Robot: UE5 mannequin SKM_Manny_Simple (own anims: MM_Idle, MM_ChargedAttack = 내려치기, MM_Death_Front_01).
@@ -167,3 +168,4 @@ for lab in ("Fight_Kane", "Fight_Eve"):
 
 les.save_all_dirty_levels()
 print("REHEARSAL placed", [a.get_actor_label() for a in eas.get_all_level_actors() if str(a.get_folder_path()) == FOLDER])
+# [AI] 끝

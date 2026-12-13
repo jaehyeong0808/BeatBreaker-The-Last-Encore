@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # PIE anim viewer: plays ANIM on Leon (single node) at RATE, turns him side-on to the camera so the floor contact
 # and the motion can be checked with winshot.ps1. ANIM = "" -> back to the anim blueprint.
@@ -23,3 +24,4 @@ loc = pawn.get_actor_location()
 cap = pawn.get_component_by_class(unreal.CapsuleComponent)
 print("actor z %.1f capsule half %.1f -> floor %.1f" % (loc.z, cap.get_scaled_capsule_half_height(), loc.z - cap.get_scaled_capsule_half_height()))
 print("mesh rel", mesh.get_editor_property("relative_location"))
+# [AI] 끝

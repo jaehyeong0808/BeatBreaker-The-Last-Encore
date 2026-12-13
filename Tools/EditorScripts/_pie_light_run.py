@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 # During PIE: set light multipliers relative to original intensity (remembered across calls)
 # STEPS "reset" | "set:PREFIX=0.5,PREFIX2=0" | "list:PREFIX" | "ev:<bias>" (post process exposure bias on all PP volumes)
 import unreal, builtins
@@ -50,3 +51,4 @@ for step in [s for s in STEPS.split(";") if s]:
             s.set_editor_property("auto_exposure_bias", float(step[3:]))
             v.set_editor_property("settings", s)
             print("ev bias", v.get_actor_label(), step[3:])
+# [AI] 끝

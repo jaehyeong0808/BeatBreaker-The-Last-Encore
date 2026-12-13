@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, math
 # (2026-12-12 v3, user: flashback / live link motions "cut", should be smooth and fit the situation)
 # Seamless loops built from existing clips, so a looping cue never jumps at its wrap point:
@@ -120,3 +121,4 @@ for i in range(n + 1):
             f[b][1] = qmul(f[b][1], axis_angle(ax, deg))
     fr.append(f)
 write("BB_Kane_HoldGear", PUSH, fr)
+# [AI] 끝

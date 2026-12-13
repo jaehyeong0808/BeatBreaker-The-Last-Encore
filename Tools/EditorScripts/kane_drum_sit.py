@@ -1,4 +1,5 @@
-﻿# Kane drum-sit animation: copies MM_Idle_Mixamo (upper-body breathing) and bends the legs into
+﻿# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
+# Kane drum-sit animation: copies MM_Idle_Mixamo (upper-body breathing) and bends the legs into
 # a seated pose (thighs forward, shins down, feet flat), arms forward with a light alternating
 # stick motion. Result: /Game/BeatBreaker/Characters/Anims/BB_Kane_DrumSit (leon_Skeleton).
 # HIP_H = hips joint height above the floor the actor stands on (seat height ~ HIP_H - 10).
@@ -105,3 +106,4 @@ for n in NAMES:
 ctrl.close_bracket(False)
 eal.save_asset(DST)
 print("saved", DST, "hip", HIP_H)
+# [AI] 끝

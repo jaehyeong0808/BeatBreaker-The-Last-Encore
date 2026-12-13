@@ -1,4 +1,5 @@
-﻿import unreal
+﻿# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
+import unreal
 # Editor viewport: front view of the entrance door (from the plaza side) -> Saved\Shots\door_front_<TAG>.png
 # HIDE_DOOR hides Entrance_Door in the editor for the shot (not saved).
 TAG, HIDE_DOOR = "hidden", True
@@ -12,3 +13,4 @@ w = ues.get_editor_world()
 unreal.SystemLibrary.execute_console_command(w, "HighResShot 1280x720 filename=C:/UE/BeatBreaker/Asset_Test/Saved/Shots/door_front_%s.png" % TAG)
 print("shot", TAG)
 
+# [AI] 끝

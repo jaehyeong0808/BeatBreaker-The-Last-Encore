@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # 12-04: zone lighting choices (Kane D / Training C / Stair B). Multiplies current editor intensity once.
 import unreal
 MULT = {
@@ -21,3 +22,4 @@ for a in sorted(eas.get_all_level_actors(), key=lambda a: a.get_actor_label()):
                 c.set_editor_property("light_color", unreal.Color(r=r, g=g, b=b, a=255)); msg += " color %s" % (COLOR[pre],)
             print(msg)
 print("saved:", unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).save_all_dirty_levels())
+# [AI] 끝

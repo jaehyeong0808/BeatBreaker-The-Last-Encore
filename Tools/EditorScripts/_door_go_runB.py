@@ -1,4 +1,5 @@
-﻿import unreal
+﻿# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
+import unreal
 # PIE: put Leon where a player would press F at the entrance door (edge of the trigger, off-centre) and start the transition.
 ues = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem)
 w = ues.get_game_world()
@@ -47,3 +48,4 @@ def tick(dt):
 st["h"] = unreal.register_slate_post_tick_callback(tick)
 print("SEQSHOTS armed")
 
+# [AI] 끝

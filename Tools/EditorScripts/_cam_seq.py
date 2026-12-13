@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, math
 # PIE: stage the reunion (Leon at TP_RionReunion, Eve at TP_EveFace, Kane at TP_KaneNear, all facing Leon/each other)
 # or the flashback set (SHOW_FB), then shoot each camera in CAMS in turn -> Saved\Shots\cam_<label>.png
@@ -54,3 +55,4 @@ def tick(dt):
 
 st["h"] = unreal.register_slate_post_tick_callback(tick)
 print("CAMSEQ armed", len(CAMS))
+# [AI] 끝

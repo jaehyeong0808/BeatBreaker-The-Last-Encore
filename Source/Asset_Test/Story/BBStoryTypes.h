@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 스토리 데이터 구조(대사 줄·큐·플래그) 정의 초안 생성 후 팀원이 수정
 // BeatBreaker story: shared types for dialogue lines.
 #pragma once
 
@@ -197,3 +198,4 @@ struct FBBLine
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Story|Cutscene")
 	float MovieStart = 0.f;
 };
+// [AI] 끝

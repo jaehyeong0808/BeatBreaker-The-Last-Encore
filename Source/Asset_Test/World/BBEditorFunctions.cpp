@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 에디터용 보조 함수(골반 높이 보정 등) 코드 초안 생성 후 팀원이 수정
 #include "World/BBEditorFunctions.h"
 
 #include "Animation/Skeleton.h"
@@ -35,3 +36,4 @@ int32 UBBEditorFunctions::UseMeshProportions(USkeleton* Skeleton, FName RootBone
 	}
 	return Changed;
 }
+// [AI] 끝

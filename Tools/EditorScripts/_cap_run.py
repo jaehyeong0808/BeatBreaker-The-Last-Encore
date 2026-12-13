@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, os
 SHOTS = {"s3_stage_front": (7400, 0, 450, -8, 0), "s3_stage_left": (8545, 650, 330, -10, 270), "s3_stage_right": (8545, -650, 330, -10, 90), "s3_stage_back": (8250, 0, 320, 2, 0)}
 OUTDIR = r"D:\Work\Asset_Test\Tools\ZoneA"
@@ -17,3 +18,4 @@ for name, (x, y, z, pitch, yaw) in SHOTS.items():
     unreal.RenderingLibrary.export_render_target(world, rt, OUTDIR, name + ".png")
     print("saved", name)
 eas.destroy_actor(cap)
+# [AI] 끝

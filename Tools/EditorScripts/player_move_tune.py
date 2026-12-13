@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # 2026-12-05: snappier player movement. With the template values (accel 2048, ground friction 8, turn 500 deg/s)
 # a direction change kept sliding the old way for ~0.8 s, so W -> D drew a wide arc ("부채꼴로 돈다").
@@ -19,3 +20,4 @@ for p in ["max_acceleration", "ground_friction", "rotation_rate", "braking_decel
     print(p, mv.get_editor_property(p))
 unreal.EditorAssetLibrary.save_loaded_asset(bp, False)
 print("saved")
+# [AI] 끝

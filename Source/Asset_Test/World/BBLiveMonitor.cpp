@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 실시간 모니터 화면 액터 코드 초안 생성 후 팀원이 수정
 #include "World/BBLiveMonitor.h"
 
 #include "Story/BBStorySubsystem.h"
@@ -245,3 +246,4 @@ void ABBLiveMonitor::Tick(float DeltaSeconds)
 		break;
 	}
 }
+// [AI] 끝

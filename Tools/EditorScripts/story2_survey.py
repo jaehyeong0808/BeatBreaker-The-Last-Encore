@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 les = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
@@ -31,3 +32,4 @@ for a in acts:
     if lc:
         c = lc.get_editor_property("light_color")
         print("%s | %s | %s | I=%.1f mob=%s col=(%d,%d,%d)" % (a.get_class().get_name(), a.get_actor_label(), p(a.get_actor_location()), lc.get_editor_property("intensity"), lc.get_editor_property("mobility"), c.r, c.g, c.b))
+# [AI] 끝

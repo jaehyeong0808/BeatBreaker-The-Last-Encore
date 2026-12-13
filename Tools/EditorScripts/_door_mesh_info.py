@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Prints the entrance door mesh, its materials / sections, and door-like meshes in the project.
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
@@ -21,3 +22,4 @@ for d in ar.get_assets(f):
     n = str(d.asset_name)
     if "door" in n.lower() or "Door" in n:
         print("DOORMESH", str(d.package_name))
+# [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # 2026-12-06 (31장): cut the static training robot out of the merged layout mesh BB_02___Fittings_and_signage_001
 # (L_E). The world-box hole material (dummy_robot_hide.py) hid it from the camera but Nanite + virtual shadow maps
@@ -87,3 +88,4 @@ print("spot ->", spot.get_actor_location())
 # NOTE moved actors only reach the disk if modify() was called; save L_E explicitly (it is a sublevel of L_B)
 les.set_current_level_by_name("L_E_Backstage")
 print("saved L_E", les.save_current_level(), "dirty", les.save_all_dirty_levels())
+# [AI] 끝

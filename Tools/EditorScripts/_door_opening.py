@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Measures the opening of Entrance_Wall around the entrance door (line traces that ignore the door).
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
@@ -21,3 +22,4 @@ for y in (-150, 0, 150):
     print("y", y, "up", tr(unreal.Vector(X, y, 20), unreal.Vector(X, y, 800)))
 for x in (4560, 4600, 4700, 4740):
     print("x", x, "+Y", tr(unreal.Vector(x, 0, 150), unreal.Vector(x, 600, 150)))
+# [AI] 끝

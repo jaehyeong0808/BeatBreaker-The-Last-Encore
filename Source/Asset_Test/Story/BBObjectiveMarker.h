@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 목표 위치 표시 액터 코드 초안 생성 후 팀원이 수정
 // BeatBreaker objective marker (2026-12-05): "where do I go?" — a small diamond + label + distance drawn by the
 // story HUD over this spot (or over FollowActor, e.g. Eve) while ShowFlag is set and HideFlag is not.
 // Off screen it sticks to the screen edge and points the way. Hidden during lines, fights and cut-scene shots.
@@ -43,3 +44,4 @@ public:
 	bool IsActive(const UBBStorySubsystem* Story) const;
 	FVector GetMarkerLocation() const;
 };
+// [AI] 끝

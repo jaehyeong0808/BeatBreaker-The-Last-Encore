@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, builtins
 # PIE bot for Fight_Eve: dodges just before every strike, attacks in the gaps; logs HP / state / hurts.
 CMD = "__CMD__"
@@ -61,3 +62,4 @@ elif CMD == "stop":
         unreal.unregister_slate_post_tick_callback(B["h"])
         B["h"] = None
     print("BOT stopped")
+# [AI] 끝

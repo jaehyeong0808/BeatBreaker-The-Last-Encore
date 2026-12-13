@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 les = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
@@ -10,3 +11,4 @@ smc = acts["BB_02___Fittings_and_signage_001"].get_component_by_class(unreal.Sta
 print("slots", [m.get_name() for m in smc.get_materials()][2:5])
 l = acts["Spot_ArchiveTerminal"].get_editor_property("lines")
 print("term line0 shot", l[0].get_editor_property("shot").get_actor_label() if l[0].get_editor_property("shot") else None)
+# [AI] 끝

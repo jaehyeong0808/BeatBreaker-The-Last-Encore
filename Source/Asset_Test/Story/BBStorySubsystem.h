@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 대사·자막·카메라·큐·플래그 데이터 재생(컷씬 재생기) 코드 초안 생성 후 팀원이 수정
 // BeatBreaker story: flags, objective, subtitle playback and the interaction key.
 // Lives on the GameInstance so flags survive level changes (A -> B).
 #pragma once
@@ -411,3 +412,4 @@ private:
 	UPROPERTY(Transient) TObjectPtr<USoundBase> SoftHitSound;
 	UPROPERTY(Transient) TSubclassOf<UCameraShakeBase> HitShake;
 };
+// [AI] 끝

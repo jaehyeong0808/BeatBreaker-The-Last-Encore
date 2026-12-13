@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 LEVEL = "/Game/BeatBreaker/Maps/L_E_Backstage"
 les = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
@@ -104,3 +105,4 @@ s = unreal.EditorLevelUtils.add_level_to_world(w, LEVEL, unreal.LevelStreamingAl
 print("streamed E into lobby:", s)
 les.save_current_level()
 unreal.EditorLoadingAndSavingUtils.save_dirty_packages(True, True)
+# [AI] 끝

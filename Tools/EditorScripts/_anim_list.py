@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # List anim sequences (path, skeleton, length) filtered by name keywords; plus the opponents' skeletons.
 KEYS = ["walk", "run", "strafe", "jog", "idle", "stance", "kick", "counter", "uppercut", "combat", "punch", "roundhouse"]
@@ -22,3 +23,4 @@ for a in unreal.GameplayStatics.get_all_actors_of_class(w, unreal.BBBeatFight):
             sm = m.get_editor_property("skeletal_mesh_asset")
             print(a.get_actor_label(), key, o.get_actor_label(), sm.get_path_name() if sm else None,
                   sm.get_editor_property("skeleton").get_path_name() if sm else None, m.get_editor_property("relative_location"), m.get_editor_property("relative_rotation"), m.get_editor_property("relative_scale3d"))
+# [AI] 끝

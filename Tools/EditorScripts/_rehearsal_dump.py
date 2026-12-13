@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Dumps the practice-area story actors of L_E (class, location, flags, lines) -> Saved\rehearsal_dump.txt
 les = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
@@ -25,3 +26,4 @@ for a in eas.get_all_level_actors():
         pass
 open(unreal.Paths.project_saved_dir() + "rehearsal_dump.txt", "w", encoding="utf-8").write("\n".join(out))
 print("DUMP ok", len(out))
+# [AI] 끝

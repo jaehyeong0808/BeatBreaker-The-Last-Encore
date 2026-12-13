@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 프롤로그 메시지 위젯 코드 초안 생성 후 팀원이 수정
 #include "PrologueMessageWidget.h"
 #include "Blueprint/WidgetTree.h"
 #include "Components/CanvasPanel.h"
@@ -128,3 +129,4 @@ FReply UPrologueMessageWidget::NativeOnKeyDown(const FGeometry& G,const FKeyEven
  if(E.GetKey()==EKeys::R && SequenceState==TEXT("Ready")) { ReplayAttachment(); return FReply::Handled(); }
  return Super::NativeOnKeyDown(G,E);
 }
+// [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # Opening cutscene: import Rion's face-expression copy (Tools/Characters/UE/leon_face.fbx, made by
 # Tools/Characters/bl_face) as /Game/BeatBreaker/Cutscene/Opening/Face/leon_face on the shared leon_Skeleton,
 # with the morph targets BB_BrowsUp / BB_EyesWide / BB_JawOpen. Material and physics come from the game mesh.
@@ -122,3 +123,4 @@ unreal.EditorAssetLibrary.save_asset(m.get_path_name())
 print("mesh", m.get_path_name(), "skeleton", m.get_editor_property("skeleton").get_name(),
       "morphs", [x.get_name() for x in m.get_editor_property("morph_targets")], "material", mi.get_path_name(),
       "height %.1f (game %.1f)" % (m.get_bounds().box_extent.z * 2, game.get_bounds().box_extent.z * 2))
+# [AI] 끝

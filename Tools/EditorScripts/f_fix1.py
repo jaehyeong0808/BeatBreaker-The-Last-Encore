@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 les = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
@@ -20,3 +21,4 @@ light((9900, -3100, 420), 35.0, unreal.Color(r=255, g=170, b=90, a=255), 600.0, 
 light((10600, -2800, 260), 18.0, unreal.Color(r=140, g=190, b=255, a=255), 380.0, "F_ControlMonitorGlow")
 les.save_current_level()
 les.load_level("/Game/BeatBreaker/Maps/L_B_Lobby")
+# [AI] 끝

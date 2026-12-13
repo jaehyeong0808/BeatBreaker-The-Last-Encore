@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, math
 # (2026-12-08 home, user feedback) Kane's drum kit was part of the merged Blender layout meshes and too big for him
 # (bass drum 1.6 m, cymbals 1.3 m, throne 76 cm above the riser). This cuts every piece standing on the drum riser
@@ -160,3 +161,4 @@ if c6:
 # Throne / Kane mark after scaling (the throne seat was centred at about (11417, -513), top z 222).
 seat = unreal.Vector(P.x + (11417.0 - P.x) * S, P.y + (-513.0 - P.y) * S, P.z + (222.0 - P.z) * S)
 print("seat now", seat, "seat height above riser %.1f" % (seat.z - P.z))
+# [AI] 끝

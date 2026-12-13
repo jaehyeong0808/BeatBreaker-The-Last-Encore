@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # (2026-12-08) Re-scale the cut-out kit without cutting again: KaneDrums_* actor scale, Col_Detail_06 (from its
 # "bborig:" tag), TP_KaneDrums. Afterwards rebuild the sit/play anim with HIP = seat height + 8.
@@ -18,3 +19,4 @@ acts["TP_KaneDrums"].set_actor_location(unreal.Vector(P.x + (11418.0 - P.x) * S,
 seat = P.z + (222.0 - P.z) * S
 print("S", S, "seat height %.1f -> HIP %.1f" % (seat - P.z, seat - P.z + 8.0), "TP", acts["TP_KaneDrums"].get_actor_location(),
       "col6", c6.get_actor_location(), c6.get_actor_scale3d())
+# [AI] 끝

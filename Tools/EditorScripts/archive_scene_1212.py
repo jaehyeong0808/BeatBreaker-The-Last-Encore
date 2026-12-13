@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, math
 # (2026-12-12) Archive terminal scene + Eve's live link: characters act to their lines (feedback: they stood still /
 # Eve looped one motion). Run AFTER kane_aftermath_place (it re-creates Leon_CS04 and the CS04_FB_* flashback marks).
@@ -349,3 +350,4 @@ A["Act_StageCast"].set_editor_property("delay", 6.2)
 les.save_current_level()
 print("archive scene:", len(L), "lines /", sum(len(l.get_editor_property("cues")) for l in L), "cues;",
       "live link:", len(LL), "lines /", sum(len(l.get_editor_property("cues")) for l in LL), "cues")
+# [AI] 끝

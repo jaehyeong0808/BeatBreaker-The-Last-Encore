@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # 2026-12-06: the finale ("마지막 연주") becomes a staged 2-on-1 bout: Eve and Kane take turns against Leon on
 # Exhilarate (Kevin MacLeod, 170 BPM), no defeat (흐름: 패배 조건 없음), it ends on the song's last hit.
@@ -148,3 +149,4 @@ print("Fight_Final", ff.get_actor_location(), "partner", ff.get_editor_property(
       "pattern", [str(x).split(".")[-1] for x in sec.get_editor_property("pattern")],
       "lights", len(sec.get_editor_property("lights")), "shots", [a.get_actor_label() for a in ff.get_editor_property("intro_shots")])
 print("Act_FinalEnd", end.get_editor_property("trigger_flag"), end.get_editor_property("delay"))
+# [AI] 끝

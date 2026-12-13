@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, math
 # (2026-12-13) Cutscene 07 (main-stage reunion): clips made from the Mixamo downloads (mixamo07_import -> mixamo07_retarget first).
 #   BB_Eve_TurnRight_IP   Eve's sad right turn with the turn taken OUT of the hips (in place): the cue turns the actor instead
@@ -181,3 +182,4 @@ pk = AP.get_anim_pose_at_time(keys_anim, 2.0, opt)
 print("BB_Eve_KeysStand len %.2f, hands at 2 s: z %.1f fwd %.1f, hips z %.1f, L foot z %.1f" % (
     keys_anim.get_play_length(), hands(pk)[0], hands(pk)[1], AP.get_bone_pose(pk, "Hips", W).translation.z,
     AP.get_bone_pose(pk, "LeftFoot", W).translation.z))
+# [AI] 끝

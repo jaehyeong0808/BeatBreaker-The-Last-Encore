@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
 acts = {a.get_actor_label(): a for a in eas.get_all_level_actors()}
@@ -11,3 +12,4 @@ for lab in ("Spot_ArchiveTerminal", "Act_KaneDefeated", "Spot_RestoredRecord", "
                                           l.get_editor_property("text").replace("\n", " / ")[:110]))
 open(unreal.Paths.project_saved_dir() + "lines_dump.txt", "w", encoding="utf-8").write("\n".join(out))
 print("LINES ok")
+# [AI] 끝

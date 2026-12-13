@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, os
 # (2026-12-13, handover 61) The teammates' two videos and the new final song.
 #  - Content/Movies/BB_AccidentRecord_v8.mp4  (3 years ago, 1:29)   -> MS_AccidentRecord (played by Act_RecordReplay, see cs10_reconcile_place)
@@ -103,3 +104,4 @@ bo.set_editor_property("lines_delay", 1.2)
 les.save_current_level()
 s0 = ff.get_editor_property("sections")[0]
 print("Fight_Final", s0.get_editor_property("bpm"), s0.get_editor_property("music_start"), s0.get_editor_property("loop_start"), s0.get_editor_property("loop_end"), s0.get_editor_property("label"))
+# [AI] 끝

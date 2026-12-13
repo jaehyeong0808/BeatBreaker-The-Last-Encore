@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, math
 # (2026-12-12) Shared helpers for the accident-flashback acting clips (leon_console_anim_1212, kane_hold_heavy_1212).
 # Imported by those scripts (sys.path), not run on its own.
@@ -100,3 +101,4 @@ def aim_chain(parent_q, loc_a, loc_b, loc_c, A0, E, H):
     b_dir = norm(qb0.rotate_vector(loc_c.translation))
     qb = qmul(between(b_dir, norm(sub(H, E))), qb0)
     return qa, qb
+# [AI] 끝

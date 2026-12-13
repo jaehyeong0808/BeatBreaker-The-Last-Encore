@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 # Story play test helper (run during PIE). Steps separated by ';' e.g.
 #   "flags:hall_entered,records_heard;tp:9680,-1052,200,0;state"
 # tp:x,y,z,yaw | f (press F) | skip (Tab) | flags:a,b | clear:a | state | actors | shot:name (UI screenshot) | cmd:<console>
@@ -77,3 +78,4 @@ for step in [s.strip() for s in STEPS.split(";") if s.strip()]:
             print("%-12s %-6s section %d  leon %.0f  opp %.0f" % (lab, a.get_state_name(), a.get_section_index(), a.get_player_health(), a.get_opponent_health_value()))
     else:
         print("unknown step", step)
+# [AI] 끝

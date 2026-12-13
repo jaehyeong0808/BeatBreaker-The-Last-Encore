@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # List actors near Eve's stand-in (to find her keyboard / piano) in the open map.
 w = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world()
@@ -20,3 +21,4 @@ for a in unreal.GameplayStatics.get_all_actors_of_class(w, unreal.Actor):
         print("%-34s %-22s d%5.0f loc(%.0f,%.0f,%.0f) yaw %.0f scale %s ext(%.0f,%.0f,%.0f) %s" % (
             a.get_actor_label()[:34], a.get_class().get_name()[:22], d, L.x, L.y, L.z, a.get_actor_rotation().yaw,
             a.get_actor_scale3d(), e.x, e.y, e.z, meshes[:3]))
+# [AI] 끝

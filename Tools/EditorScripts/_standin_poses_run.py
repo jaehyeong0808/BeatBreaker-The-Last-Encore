@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, math
 # PIE: pose a stand-in (SkeletalMeshActor) through several anims (paused at a fraction) and shoot it from the front
 # with a borrowed camera -> Saved\Shots\cam_<PREFIX><i>.png. ANIMS = [(asset name, fraction)]
@@ -54,3 +55,4 @@ def tick(dt):
 
 st["h"] = unreal.register_slate_post_tick_callback(tick)
 print("POSES armed", len(ANIMS))
+# [AI] 끝

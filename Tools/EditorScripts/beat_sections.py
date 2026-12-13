@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # Blender headless: beat clarity per frequency band, fixed BPM, loud sections only.
 # "C:\Program Files\Blender Foundation\Blender 4.5\blender.exe" -b --factory-startup --python Tools\ZoneA\beat_sections.py -- a.wav 136 b.wav 128 ...
 # Why: a deep sub kick (35-110 Hz) can be perfectly regular and still be inaudible on laptop speakers / under loud
@@ -77,3 +78,4 @@ for path, bpm in zip(args[0::2], args[1::2]):
             print("BLK %-12s %6.1f-%6.1fs bars %3d-%3d  loud %.2f  full %.2f  small %.2f" % (
                 path.split("\\")[-1][:12], s, s + blk, round((s - bp) / (4 * p)), round((s - bp) / (4 * p)) + 7,
                 l / bl.max(), clar(on["FULL"], m), clar(on["SMALL"], m)))
+# [AI] 끝

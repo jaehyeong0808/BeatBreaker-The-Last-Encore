@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 플래그에 따른 조명·액터·음악·화면 페이드 변경과 상태 복원 코드 초안 생성 후 팀원이 수정
 // BeatBreaker story: when a story flag is set, run a small staged event:
 // show / hide actors, fade lights on or off one after another, move an actor (a stand-in character),
 // move the player, play an animation on a stand-in or the player, start music, then play lines.
@@ -248,3 +249,4 @@ private:
 	bool bRan = false;
 	bool bScheduled = false;
 };
+// [AI] 끝

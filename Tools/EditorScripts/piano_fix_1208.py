@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, math
 # (2026-12-08 home, user feedback) Eve's keyboard "sticks out too far forward"; and why are a cable and a mic next to it?
 #  - Removes from BB_07 (current mesh, after kane_drums_fix_1208): the boom mic stand left of the keyboard (pole at
@@ -76,3 +77,4 @@ else:
     unreal.EditorAssetLibrary.save_loaded_asset(new)
     comp.set_editor_property("static_mesh", new)
     print("BB_07 ->", path)
+# [AI] 끝

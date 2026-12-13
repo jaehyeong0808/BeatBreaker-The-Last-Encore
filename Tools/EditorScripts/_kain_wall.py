@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 w = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_game_world()
 def tr(s, e):
@@ -13,3 +14,4 @@ for a in unreal.GameplayStatics.get_all_actors_of_class(w, unreal.Actor):
     o, e = a.get_actor_bounds(False)
     if 1 < e.length() < 3000 and abs(o.x - 4030) < 400 + e.x and abs(o.y - 2800) < 250 + e.y and o.z - e.z < 300 and o.z + e.z > 120:
         print("  ", a.get_actor_label(), "o(%.0f,%.0f,%.0f) e(%.0f,%.0f,%.0f)" % (o.x, o.y, o.z, e.x, e.y, e.z))
+# [AI] 끝

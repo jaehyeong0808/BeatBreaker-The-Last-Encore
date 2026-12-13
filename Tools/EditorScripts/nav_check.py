@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 ues = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem)
 w = ues.get_editor_world()
@@ -18,3 +19,4 @@ for (na, a), (nb, b) in zip(P, P[1:]):
     end = pts[-1] if pts else None
     miss = ((end.x - b[0]) ** 2 + (end.y - b[1]) ** 2) ** 0.5 if end else -1
     print("%-22s -> %-22s : %s  len %.0f  points %d  end-miss %.0f" % (na, nb, "PARTIAL" if partial else "OK", length, len(pts), miss))
+# [AI] 끝

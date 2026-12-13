@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 param([string[]]$Anims, [double[]]$Times, [string]$Out, [double]$Yaw = 90)
 # PIE: freezes Leon in each anim at each time (side view) and builds one contact sheet (rows = anims, cols = times).
 Add-Type -AssemblyName System.Drawing
@@ -37,3 +38,4 @@ print("ok")
 }
 $sheet.Save($Out, [Drawing.Imaging.ImageFormat]::Jpeg)
 $g.Dispose(); $sheet.Dispose()
+# [AI] 끝

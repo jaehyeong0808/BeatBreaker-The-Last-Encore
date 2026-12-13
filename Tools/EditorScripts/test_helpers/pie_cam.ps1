@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 param([string]$Shots, [string]$EV="2.0", [string]$Sheet="", [double]$Gamma=1.0)
 $sc="C:\UE\BeatBreaker_1210_test\Asset_Test\Tools\ZoneA\test_helpers"
 $code=(Get-Content "$sc\pie_cam.py" -Raw).Replace("__SHOTS__",$Shots).Replace("__EV__",$EV)
@@ -15,3 +16,4 @@ if($Sheet){
     $g.DrawString($names[$k],$f,[Drawing.Brushes]::Yellow,$x+6,$y+4) }
   $bmp.Save("C:\UE\BeatBreaker_1210_test\Asset_Test\Saved\TestShots\$Sheet.jpg",[Drawing.Imaging.ImageFormat]::Jpeg); $g.Dispose(); $bmp.Dispose()
 }
+# [AI] 끝

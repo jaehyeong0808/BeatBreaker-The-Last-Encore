@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, math, os
 # (2026-12-13) Cutscene 07 (main-stage reunion) props. Re-runnable (destroys and rebuilds every CS07_ prop actor).
 #  - Eve's monitor cart next to her keyboard: stand + bezel + 3 screen faces (timeline / split tracks / safety state), only
@@ -185,3 +186,4 @@ hum.set_editor_property("lines", [])
 
 les.save_current_level()
 print("props done")
+# [AI] 끝

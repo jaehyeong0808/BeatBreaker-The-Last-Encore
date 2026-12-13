@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 실시간 모니터 화면 액터 코드 초안 생성 후 팀원이 수정
 // BeatBreaker live monitor (2026-12-04): Eve's "실시간 연결" shown on a real screen instead of appearing out of nowhere.
 // A scene capture in a hidden studio set (an Eve copy, purple light) renders into a texture shown on the screen mesh.
 //  - Before OnFlag: screen dark (faint standby glow).
@@ -113,3 +114,4 @@ private:
 	float StateTime = 0.f;
 	float Clock = 0.f;
 };
+// [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # Leon / Kane / Eve share leon_Skeleton. Make bone lengths come from each mesh (not from Leon-based animations),
 # so Kane's and Eve's arms keep their own proportions. Uses the C++ helper UBBEditorFunctions.UseMeshProportions.
@@ -23,3 +24,4 @@ hips = next((b for b in bones if b.lower().endswith("hips") or b.lower() == "pel
 n = unreal.BBEditorFunctions.use_mesh_proportions(skel, root, hips)
 unreal.EditorAssetLibrary.save_loaded_asset(skel, False)
 print("SKEL proportions: root %s hips %s changed %d bones (of %d)" % (root, hips, n, len(bones)))
+# [AI] 끝

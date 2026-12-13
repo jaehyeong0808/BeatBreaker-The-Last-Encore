@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # PIE stills from camera actors (by label), using the live monitor's capture component
 SHOTS = __SHOTS__
@@ -35,3 +36,4 @@ finally:
     cc.set_editor_property("texture_target", keep[2]); cc.set_editor_property("fov_angle", keep[3])
     cc.set_editor_property("primitive_render_mode", keep[4]); cc.set_editor_property("post_process_settings", keep[5]); cc.set_editor_property("capture_source", keep[6])
 print("cam stills", [s[0] for s in SHOTS])
+# [AI] 끝

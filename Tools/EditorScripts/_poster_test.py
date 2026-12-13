@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, builtins
 # PIE on L_A (title skipped): stand at the poster, press F, screenshot (with UI) at TIMES, log shot / hidden state.
 TIMES = (0.05, 0.45, 0.9, 1.6, 4.0, 6.0, 8.5, 9.6)
@@ -29,3 +30,4 @@ def tick(dt):
 
 st["h"] = unreal.register_slate_post_tick_callback(tick)
 print("poster test armed")
+# [AI] 끝

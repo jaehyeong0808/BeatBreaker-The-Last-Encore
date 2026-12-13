@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 eal = unreal.EditorAssetLibrary
 names = {}
@@ -15,3 +16,4 @@ for a in ("MM_Attack_01_Mixamo", "MM_Attack_02_Mixamo", "MM_Attack_03_Mixamo", "
         print("ANIM", a, an.get_editor_property("skeleton").get_path_name() if an.get_editor_property("skeleton") else None, names[a])
     else:
         print("ANIM", a, "MISSING")
+# [AI] 끝

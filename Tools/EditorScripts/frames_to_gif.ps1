@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 param([string]$ListFile, [string]$Out, [int]$X = 503, [int]$Y = 143, [int]$W = 1624, [int]$H = 778, [double]$Scale = 0.5, [int]$DelayCs = 12)
 # Crops a list of screenshots (one path per line) to the PIE viewport and writes a looping animated GIF (WPF encoder,
 # per-frame delay in 1/100 s, NETSCAPE2.0 loop block patched in). Used for the title-motion preview.
@@ -22,3 +23,4 @@ $loop = [byte[]](0x21, 0xFF, 0x0B) + [Text.Encoding]::ASCII.GetBytes("NETSCAPE2.
 $outBytes = $b[0..($at - 1)] + $loop + $b[$at..($b.Length - 1)]
 [IO.File]::WriteAllBytes($Out, [byte[]]$outBytes)
 "wrote $Out  frames $($enc.Frames.Count)  $([math]::Round($outBytes.Length / 1MB, 2)) MB"
+# [AI] 끝

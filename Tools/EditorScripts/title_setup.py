@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # Opening flow (BeatBreaker_흐름.txt 1 -> 4), 2026-12-04:
 #  L_A: BBTitleDirector + TitleCam (title screen over the dark venue, phone message, then play),
@@ -54,3 +55,4 @@ for a in eas.get_all_level_actors():
     if isinstance(a, unreal.PlayerStart):
         print("L_B start", a.get_actor_location(), a.get_actor_rotation().yaw)
 print("saved B", les.save_all_dirty_levels())
+# [AI] 끝

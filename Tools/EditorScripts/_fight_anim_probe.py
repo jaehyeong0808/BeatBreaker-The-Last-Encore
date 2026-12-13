@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Contact moments of the retargeted fight anims: local maxima of hand / foot reach (horizontal distance from the hips),
 # plus root travel. Used for the beat-quantised impacts in BBBeatFight.
@@ -31,3 +32,4 @@ for n in NAMES:
     peaks.sort()
     h0, h1 = rows[0][1], rows[-1][1]
     print("%-28s len %.3f  root travel (%.0f,%.0f)  reach peaks %s" % (n, L, h1.x - h0.x, h1.y - h0.y, peaks[:8]))
+# [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 w = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_game_world()
 P = unreal.Vector(11895, -2318, 240)
@@ -16,3 +17,4 @@ for a in unreal.GameplayStatics.get_all_actors_of_class(w, unreal.Actor):
             if isinstance(c, unreal.StaticMeshComponent) and c.static_mesh: m = c.static_mesh.get_name()
             print(a.get_actor_label(), c.get_name(), c.get_class().get_name(), m, "hiddenActor", a.get_editor_property("hidden"), props)
         break
+# [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Ad kiosk (SM_StandingSignAd_A01) in L_A: material slots, their textures, mesh sockets / section bounds.
 les = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
@@ -18,3 +19,4 @@ for i, m in enumerate(smc.get_materials()):
         print("    ", e)
 sm_lib = unreal.get_editor_subsystem(unreal.StaticMeshEditorSubsystem)
 print("lod0 sections", sm_lib.get_number_materials(mesh) if hasattr(sm_lib, "get_number_materials") else "?")
+# [AI] 끝

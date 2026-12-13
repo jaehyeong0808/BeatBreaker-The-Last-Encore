@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # 2026-12-11: the accident-day flashback line "리온, 제어 장치에서 손 떼!" played over a calm talk gesture.
 # Builds BB_Kane_UrgentShout (re-runnable): from MM_Idle_Mixamo, Kane snaps into an urgent pose -
 # chest leans forward, head pushed forward (shouting), right arm thrown out toward Rion (stop / hands off),
@@ -153,3 +154,4 @@ for t in (0.0, 0.3, 0.6, 1.3, 2.0, L):
     l = AP.get_bone_pose(p, "LeftHand", W).translation
     hd = AP.get_bone_pose(p, "Head", W).translation
     print("urgent t=%.2f R (%.0f,%.0f,%.0f) L (%.0f,%.0f,%.0f) head (%.0f,%.0f,%.0f)" % (t, r.x, r.y, r.z, l.x, l.y, l.z, hd.x, hd.y, hd.z))
+# [AI] 끝

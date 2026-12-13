@@ -1,4 +1,5 @@
-﻿import unreal, builtins
+﻿# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
+import unreal, builtins
 # PIE monitor (37장): every frame, checks whether the fight opponent / partner body (capsule 30 x 70 at hips height,
 # lifted off the floor) overlaps a static prop. Logs the prop names. CMD: start | stat | stop ; LABEL = fight label.
 CMD = "__CMD__"
@@ -61,3 +62,4 @@ elif CMD == "stop":
         unreal.unregister_slate_post_tick_callback(OW["h"])
         OW["h"] = None
     print("overlap watch off")
+# [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, math
 # PIE (L_E), 2026-12-05 v2: plays the practice-robot rehearsal by itself (explanations skipped with PressConfirm after
 # a moment, attacks on the beat, dodges on strikes, BEAT BREAK notes on their beats) and logs TUT2 ...;
@@ -126,3 +127,4 @@ def tick(dt):
 
 st["h"] = unreal.register_slate_post_tick_callback(tick)
 print("TUT2 armed")
+# [AI] 끝

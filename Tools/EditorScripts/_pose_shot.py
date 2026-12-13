@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, math
 # PIE: pause an anim on Leon at a fraction, put a camera in front of him, screenshot.
 ANIM, FRAC, NAME = "__ANIM__", __FRAC__, "__NAME__"
@@ -22,3 +23,4 @@ cam.set_actor_location_and_rotation(p, unreal.Rotator(roll=0.0, pitch=math.degre
 pc.set_view_target_with_blend(cam, 0.0)
 unreal.SystemLibrary.execute_console_command(w, "HighResShot 960x720 filename=C:/UE/BeatBreaker/Asset_Test/Saved/Shots/pose_%s.png" % NAME)
 print("POSE", NAME)
+# [AI] 끝

@@ -1,4 +1,5 @@
-﻿param([string]$Out = "D:\BeatBreaker_AssetTest_2026-12-12.zip")
+﻿# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
+param([string]$Out = "D:\BeatBreaker_AssetTest_2026-12-12.zip")
 # Zip Asset_Test for the school PC: same layout as earlier zips (entries start with "Asset_Test/"),
 # without Intermediate / DerivedDataCache / .vs and only the backup + screen folders of Saved.
 $ErrorActionPreference = "Stop"
@@ -42,3 +43,4 @@ try {
 } finally { $zip.Dispose() }
 Move-Item $tmp $Out -Force
 "DONE {0} files, zip {1:N2} GB, {2:N0}s" -f $files.Count, ((Get-Item $Out).Length/1GB), $sw.Elapsed.TotalSeconds | Out-File $log -Append -Encoding utf8
+# [AI] 끝

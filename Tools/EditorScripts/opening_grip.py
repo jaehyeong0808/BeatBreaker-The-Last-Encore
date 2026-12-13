@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # Opening cutscene: designs Rion's phone grip (left hand) and writes Tools/ZoneA/opening_grip.json.
 # Pure Python (no unreal module) - run with any Python 3:  python opening_grip.py <grip_base.json> [out.json]
 #   grip_base.json = world bone transforms of the hold pose, measured in PIE (see 41장).
@@ -238,3 +239,4 @@ res = {"local": {k: [round(x, 6) for x in v] for k, v in out.items()},
 dst = sys.argv[2] if len(sys.argv) > 2 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "opening_grip.json")
 json.dump(res, open(dst, "w"), indent=1)
 print("wrote", dst)
+# [AI] 끝

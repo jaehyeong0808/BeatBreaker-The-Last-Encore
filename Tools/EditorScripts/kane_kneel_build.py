@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, math
 # (2026-12-12) Kane's beaten kneel for the end of the Kane fight / cutscene 04, built from Mixamo "Livershot Knockdown"
 # (MX_K_Livershot, converted by mixamo04_import + mixamo04_retarget) and the stairs clip.
@@ -277,3 +278,4 @@ for nm, t in (("MX_K_DefeatFall", 1.40), ("MX_K_KneelTired", 0.0), ("MX_K_KneelT
 pi = AP.get_anim_pose_at_time(idle, 0.0, opt)
 hd = AP.get_bone_pose(pi, "Head", W).translation
 print("idle head(%.0f,%.0f,%.0f)" % (hd.x, hd.y, hd.z))
+# [AI] 끝

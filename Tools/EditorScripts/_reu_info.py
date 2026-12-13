@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Prints the reunion actors' flags and where Kane/Eve stand-ins get moved (editor world).
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
@@ -22,3 +23,4 @@ for n in ("Kane_StandIn", "Eve_StandIn"):
 for n, a in acts.items():
     if n.startswith("TP_") and ("Kane" in n or "Eve" in n or "Reu" in n or "Rion" in n):
         print(n, a.get_actor_location(), a.get_actor_rotation().yaw)
+# [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Debug: top-down ASCII map of which mesh the player would land on (first hit of a downward trace),
 # to locate the drum kit / signs inside the merged Blender detail meshes. Also lists the stair lights.
@@ -44,3 +45,4 @@ while x >= X0:
     x -= STEP
 for k, v in LEGEND.items():
     print("  %s = %s" % (v, k))
+# [AI] 끝

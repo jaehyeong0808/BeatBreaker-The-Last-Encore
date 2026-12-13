@@ -1,4 +1,5 @@
-﻿import unreal
+﻿# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
+import unreal
 # Kane fight -> ForceWin, then report the fight state and the player's movement/anim settings (A/D arc hunt).
 CMD = "info"
 w = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_game_world()
@@ -21,3 +22,4 @@ elif CMD == "info":
           "mode", mesh.get_editor_property("animation_mode"), "anim", ai.get_class().get_name() if ai else None,
           "rm", ai.get_editor_property("root_motion_mode") if ai else None, "pos", pawn.get_actor_location())
 
+# [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 param([string]$Cams, [string]$Out)
 # PIE running: screenshot every camera in $Cams ("Cam_A,Cam_B") and put them on one sheet $Out (3 per row, viewport crop).
 $s = Split-Path $MyInvocation.MyCommand.Path
@@ -18,3 +19,4 @@ for ($i = 0; $i -lt $new.Count; $i++) {
     $gr.DrawImage($im, (New-Object Drawing.Rectangle $x, $y, 541, 389), $src, [Drawing.GraphicsUnit]::Pixel); $im.Dispose()
 }
 $g.Save($Out); "sheet $Out ($($new.Count) shots)"
+# [AI] 끝

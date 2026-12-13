@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, os
 SHOTS = __SHOTS__
 OUTDIR = r"__OUTDIR__"
@@ -17,3 +18,4 @@ for name, (x, y, z, pitch, yaw) in SHOTS.items():
     unreal.RenderingLibrary.export_render_target(world, rt, OUTDIR, name + ".png")
     print("saved", name)
 eas.destroy_actor(cap)
+# [AI] 끝

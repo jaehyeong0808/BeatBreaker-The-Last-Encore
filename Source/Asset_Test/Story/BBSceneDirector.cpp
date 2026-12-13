@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 장면 연출 보조 액터 코드 초안 생성 후 팀원이 수정
 #include "Story/BBSceneDirector.h"
 
 #include "Story/BBStorySubsystem.h"
@@ -97,3 +98,4 @@ void ABBSceneDirector::Run()
 	}
 	Story->PlayLines(StartLines, bLockPlayer, TArray<FName>(), StartObjective);
 }
+// [AI] 끝

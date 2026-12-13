@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # PIE: optionally teleport the pawn (TP = "x,y,z,yaw" or ""), then take player-view shots at the given times
 # -> Saved\Shots\cam_<PREFIX><i>.png  (so grid.ps1 can combine them)
@@ -33,3 +34,4 @@ def tick(dt):
 
 st["h"] = unreal.register_slate_post_tick_callback(tick)
 print("SEQSHOTS armed")
+# [AI] 끝

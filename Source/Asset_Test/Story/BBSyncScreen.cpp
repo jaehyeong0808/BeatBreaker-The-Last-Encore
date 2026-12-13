@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 무대 동기화 스크린(기록 복원 진행 표시) 코드 초안 생성 후 팀원이 수정
 #include "Story/BBSyncScreen.h"
 
 #include "Story/BBStorySubsystem.h"
@@ -617,3 +618,4 @@ void ABBSyncScreen::Tick(float DeltaSeconds)
 	Glow->SetLightColor(GlowCol);
 	Glow->SetIntensity(GlowIntensity * S.Power * (S.BannerAge >= 0.f && S.BannerAge < 1.f ? 2.f : 1.f));
 }
+// [AI] 끝

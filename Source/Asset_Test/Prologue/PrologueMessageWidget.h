@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 프롤로그 메시지 위젯 코드 초안 생성 후 팀원이 수정
 #pragma once
 #include "CoreMinimal.h"
 #include "Blueprint/UserWidget.h"
@@ -45,3 +46,4 @@ private:
  int32 Revealed=0;
  bool Notified=false;
 };
+// [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, math, sys, importlib
 # (2026-12-12 feedback 6, user: "리온이 조작하는 동작이 있으면 좋겠어")
 # Leon working the stage console in the accident flashback, built on MM_Idle_Mixamo with two-bone IK:
@@ -174,3 +175,4 @@ def slam(t):
 
 build("BB_Leon_ConsoleWork", 2.4, work, "Leon console work")
 build("BB_Leon_ConsoleSlam", 1.5, slam, "Leon console slam")
+# [AI] 끝

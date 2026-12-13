@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # PIE: how far above the floor are the feet of Leon / Kane / Eve? (floating report 2026-12-04)
 ues = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem)
@@ -30,3 +31,4 @@ for name, a in targets:
         cap = a.get_capsule_component()
         print("   capsule half height", cap.get_scaled_capsule_half_height(), "mesh rel", sk.get_editor_property("relative_location"))
     print("   bones", len(names), names[:6])
+# [AI] 끝

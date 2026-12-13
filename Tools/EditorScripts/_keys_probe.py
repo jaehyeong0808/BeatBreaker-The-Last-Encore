@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Probe: which triangles of the merged Blender meshes make up Eve's keyboard (and its stand).
 # Prints actor transforms and the world bounds of the connected pieces found in a seed box.
@@ -33,3 +34,4 @@ for lab in ["BB_11_INSTRUMENT_DETAILS", "BB_02_STAGE_EQUIPMENT"]:
     n1 = unreal.GeometryScript_MeshSelection.get_mesh_selection_info(sel2)[1] if hasattr(unreal.GeometryScript_MeshSelection, "get_mesh_selection_info") else "?"
     print("  seed", n0, "empty", e0, wb(b0))
     print("  connected", n1, "empty", e1, wb(b1))
+# [AI] 끝

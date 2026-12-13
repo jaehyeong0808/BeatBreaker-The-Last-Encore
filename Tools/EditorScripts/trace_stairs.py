@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 ues = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem)
 w = ues.get_editor_world()
@@ -22,3 +23,4 @@ def profile(label, xs, y, ignore_labels=("Blocker_CRStairs",)):
         print("   " + "  ".join(out[i:i + 6]))
 profile("E stairs centerline y=500", range(9900, 10800, 50), 450)
 profile("Stage stairs centerline y=0", range(8100, 8450, 25), 0)
+# [AI] 끝

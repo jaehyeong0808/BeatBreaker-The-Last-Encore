@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 reg = unreal.AssetRegistryHelpers.get_asset_registry()
 reg.scan_paths_synchronous(["/Game/__ExternalActors__/DerelictCorridor", "/Game/__ExternalObjects__/DerelictCorridor", "/Game/DerelictCorridor"], True)
@@ -19,3 +20,4 @@ for a in reg.get_assets_by_path("/Game/STAGE", recursive=True):
         if str(d) in ("/Game/STAGE/FBX/Scene_Props/chair", "/Game/STAGE/FBX/Scene_Props/stage"):
             stage_refs[str(a.package_name)] = str(a.asset_class_path.asset_name)
 print("stage missing referenced by:", stage_refs)
+# [AI] 끝

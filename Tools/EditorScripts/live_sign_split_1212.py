@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # (2026-12-12, user: the "LIVE LINK" picture on the live monitor covers Eve during the call.)
 # The standby sign (letters + level bars) is part of the signage layout BB_02___Fittings_and_signage_001 and sits
@@ -152,3 +153,4 @@ hl = [x for x in act.get_editor_property("hide_actors") if x and x != A.get(SIGN
 act.set_editor_property("hide_actors", hl + [s])
 les.save_current_level()
 print("layout ->", lay_sm.get_name(), "| sign ->", sign_sm.get_name())
+# [AI] 끝

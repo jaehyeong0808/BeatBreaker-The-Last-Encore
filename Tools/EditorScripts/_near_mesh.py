@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Lists actors near (X,Y) with their mesh assets (static / skeletal) -> Saved\near_mesh.txt
 X, Y, R = 11950.0, -2380.0, 450.0
@@ -19,3 +20,4 @@ for a in eas.get_all_level_actors():
                                                                a.get_actor_rotation().yaw, a.get_folder_path(), ",".join(meshes[:4])))
 open(unreal.Paths.project_saved_dir() + "near_mesh.txt", "w", encoding="utf-8").write("\n".join(out))
 print("NEAR", len(out))
+# [AI] 끝

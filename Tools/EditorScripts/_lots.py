@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 les = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
@@ -15,3 +16,4 @@ for a in eas.get_all_level_actors():
 for l, c, o, e, m, col, f in sorted(rows, key=lambda r: (r[2].x, r[2].y)):
     if c in ("PointLight", "SpotLight", "TargetPoint", "CameraActor"): continue
     print("%-30s %-14s o(%5.0f,%5.0f,%4.0f) e(%4.0f,%4.0f,%4.0f) %-28s %s %s" % (l[:30], c, o.x, o.y, o.z, e.x, e.y, e.z, m[:28], col, f))
+# [AI] 끝
