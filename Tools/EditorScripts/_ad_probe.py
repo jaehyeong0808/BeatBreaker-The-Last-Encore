@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, builtins, math
 # A/D probe through the character's own DoMove (what IA_Move calls), every tick.
 # CMD: start | stat.  MOVE = (right, forward) held for SECS seconds.
@@ -39,3 +40,4 @@ if CMD == "start":
     print("AD probe started", pawn.get_actor_location())
 else:
     print("\n".join(builtins._bb_ad["log"]))
+# [AI] 끝

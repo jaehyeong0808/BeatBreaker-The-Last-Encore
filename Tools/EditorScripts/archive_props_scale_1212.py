@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # (2026-12-12 v3, user: the archive-room equipment is big next to the people.) The control-room layout came in at
 # 1.3x with the rest of the map; the desk top stood at 126 cm and the monitors reached 270 cm (people are 178 cm).
@@ -185,3 +186,4 @@ for lab in ("BB_02___Fittings_and_signage_001",):
 les.save_current_level()
 print("done")
 
+# [AI] 끝

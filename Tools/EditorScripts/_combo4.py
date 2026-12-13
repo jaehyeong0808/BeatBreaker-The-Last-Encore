@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, math, builtins
 # PIE: starts Fight___LABEL__ and presses attack on 4 beats in a row as soon as the fight is on (Leon's 4-hit combo:
 # the 4th is the finisher). Logs COMBO4 with the clock of each press. For a frame burst with winshot.ps1.
@@ -34,3 +35,4 @@ builtins._bb_c4 = st
 f.start_fight()
 f.skip_intro()
 print("COMBO4 armed")
+# [AI] 끝

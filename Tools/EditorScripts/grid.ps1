@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 param([string]$Out, [string[]]$Names)
 # Combines up to 4 Saved\Shots\cam_<name>.png into a 2x2 grid Saved\Shots\<Out>.png
 Add-Type -AssemblyName System.Drawing
@@ -16,3 +17,4 @@ foreach ($n in $Names) {
 }
 $g.Save((Join-Path $dir "$Out.png"))
 "grid $Out"
+# [AI] 끝

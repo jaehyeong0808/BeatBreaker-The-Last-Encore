@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, builtins
 # PIE on L_A with the title showing: take N screenshots with UI ("shot showui") every STEP seconds (title motion check).
 N, STEP = 24, 0.12
@@ -18,3 +19,4 @@ def tick(dt):
 
 st["h"] = unreal.register_slate_post_tick_callback(tick)
 print("title state", d.get_state_name(), "frames", N, STEP)
+# [AI] 끝

@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 박자 판정·콤보·회피·BREAK 게이지·상대 패턴 등 박자 전투 코드 초안 생성 후 팀원이 수치·동작 수정
 #include "Fight/BBBeatFight.h"
 
 #include "Fight/BBFightHUD.h"
@@ -4861,3 +4862,4 @@ FString ABBBeatFight::GetStateName() const
 	}
 	return TEXT("?");
 }
+// [AI] 끝

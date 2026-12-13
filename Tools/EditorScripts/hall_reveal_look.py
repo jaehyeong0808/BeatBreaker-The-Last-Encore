@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # Act_HallReveal looks at TP_HallRevealLook (left of / below the control-room window), so that the window sits
 # upper-right of Rion instead of behind his back. Run with L_B_Lobby open (editor, not PIE).
@@ -21,3 +22,4 @@ act.set_editor_property("look_time", 1.8)
 print("look", tp.get_actor_location())
 les.set_current_level_by_name("L_B_Lobby")
 print("saved", les.save_all_dirty_levels())
+# [AI] 끝

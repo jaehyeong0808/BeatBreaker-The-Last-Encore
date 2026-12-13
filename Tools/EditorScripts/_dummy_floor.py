@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 w = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world()
 res = {}
@@ -14,3 +15,4 @@ for x in range(11820, 11980, 10):
             res[k] = (min(lo, z), max(hi, z), n + 1)
 for k, v in res.items():
     print(k, "z %.1f..%.1f n %d" % v)
+# [AI] 끝

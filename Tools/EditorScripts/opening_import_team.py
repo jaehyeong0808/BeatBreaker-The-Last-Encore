@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 SRC = r"C:\UE\BeatBreaker_1210_test\Asset_Test\Tools\Reference\Cutscene01_Export"
 DST = "/Game/BeatBreaker/Cutscene/Opening/TeamRig"
@@ -17,3 +18,4 @@ at.import_asset_tasks([t])
 print("imported", list(t.imported_object_paths))
 for p in unreal.EditorAssetLibrary.list_assets(DST):
     print(" ", p)
+# [AI] 끝

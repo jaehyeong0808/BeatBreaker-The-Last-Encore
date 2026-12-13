@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # BPM + first beat of a WAV (run with Blender's python: blender -b --factory-startup --python bpm_analyze.py -- file.wav ...)
 # Onset envelope (spectral flux) -> autocorrelation tempo (70..180 BPM) -> best phase. Also prints loudness per 8 bars.
 import sys, wave
@@ -73,3 +74,4 @@ for path in files:
             rms.append(20 * np.log10(np.sqrt(np.mean(seg ** 2)) + 1e-6))
     print("FILE", path.split("\\")[-1], "len %.1fs" % (len(x) / sr), "BPM %.2f" % bpm, "first beat %.3f" % ph)
     print("  loudness per 8 bars:", " ".join("%d" % r for r in rms))
+# [AI] 끝

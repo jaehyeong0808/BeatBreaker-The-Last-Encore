@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # Cutscene 03 (흐름 6장 "케인과의 대립") in L_E_Backstage — re-runnable.
 # Rebuilt in the engine from the plan agreed on 2026-12-11 (team file 03 used only for beat order / camera ideas):
 #   badge door at the top of the stairs -> Kane's voice -> Leon turns, Kane steps into the work light below ->
@@ -324,3 +325,4 @@ for g in ("Gate_KaneStairs", "Gate_KaneSpine"):
 
 les.save_current_level()
 print("CS03 placed:", len(L), "lines,", sum(len(l.get_editor_property("cues")) for l in L), "cues")
+# [AI] 끝

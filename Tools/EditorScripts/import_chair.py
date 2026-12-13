@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 src = r"C:\Users\USER\Downloads\theater_chair_red_plaid.glb"
 dst = "/Game/TheaterChair"
@@ -17,3 +18,4 @@ for a in reg.get_assets_by_path(dst, recursive=True):
         m = unreal.EditorAssetLibrary.load_asset(str(a.package_name))
         b = m.get_bounding_box()
         print("bounds cm:", b.max.x - b.min.x, b.max.y - b.min.y, b.max.z - b.min.z)
+# [AI] 끝

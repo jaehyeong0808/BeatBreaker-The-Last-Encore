@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 reg = unreal.AssetRegistryHelpers.get_asset_registry()
 for a in reg.get_assets_by_path("/Game/AbandonedPowerPlant", recursive=True):
@@ -27,3 +28,4 @@ for a in reg.get_assets_by_path("/Game/STAGE", recursive=True):
             b = unreal.EditorAssetLibrary.load_asset(str(a.package_name)).get_bounding_box()
             line += " [%d %d %d]" % (b.max.x - b.min.x, b.max.y - b.min.y, b.max.z - b.min.z)
         print(line)
+# [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 # Opening cutscene preview during PIE (after title skip): pose the player with an anim at a time, optional phone, camera.
 # /Game/BeatBreaker/Cutscene/Opening/A_Rion_Opening = asset path or "abp" (back to anim blueprint); 25.85 seconds; 560,-120,150,-1,147,45 "x,y,z,pitch,yaw,fov" or "";
 # 4.03,-0.92,-3.82,158.28,-41.45,-20.58 = "x,y,z,roll,pitch,yaw" relative to the LeftHand bone, or "" (none) ; LeftHand bone name
@@ -30,3 +31,4 @@ if CAM:
     cam.set_world_location_and_rotation(unreal.Vector(v[0], v[1], v[2]), unreal.Rotator(roll=0.0, pitch=v[3], yaw=v[4]), False, True)
     cam.set_editor_property("field_of_view", v[5] if len(v) > 5 else 40.0)
 print("preview", ANIM, TIME, CAM, PHONE)
+# [AI] 끝

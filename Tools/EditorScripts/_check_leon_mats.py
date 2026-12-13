@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Debug: materials of the Leon / Kane / Eve meshes and of the player Blueprint's mesh component (gray player check).
 eal = unreal.EditorAssetLibrary
@@ -22,3 +23,4 @@ for p in eal.list_assets("/Game/BeatBreaker/Characters", recursive=True):
                 mc = cdo.get_editor_property("mesh")
                 print("BP", p, "mesh", mc.get_editor_property("skeletal_mesh_asset").get_path_name() if mc.get_editor_property("skeletal_mesh_asset") else None,
                       "override mats", [x.get_path_name() if x else None for x in mc.get_editor_property("override_materials")])
+# [AI] 끝

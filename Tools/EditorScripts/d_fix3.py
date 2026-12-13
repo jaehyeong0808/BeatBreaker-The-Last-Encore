@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 les = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
@@ -36,3 +37,4 @@ for z in range(110, 460, 30):
 for y in range(380, 840, 40):
     hit = unreal.SystemLibrary.line_trace_single(w, unreal.Vector(XSB - 100, y, 200), unreal.Vector(XSB + 150, y, 200), unreal.TraceTypeQuery.TRACE_TYPE_QUERY1, True, [], unreal.DrawDebugTrace.NONE, True)
     print("y=%d" % y, "blocked" if hit else "open")
+# [AI] 끝

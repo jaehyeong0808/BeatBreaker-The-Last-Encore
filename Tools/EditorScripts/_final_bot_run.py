@@ -1,4 +1,5 @@
-﻿import unreal, builtins
+﻿# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
+import unreal, builtins
 # PIE bot for Fight_Final (2 vs 1): dodges before every strike, attacks in the gaps; logs who attacks, where the
 # two performers stand around Leon, hurts, state and song progress. CMD: start | stat | shot | stop.
 CMD = "stat"
@@ -68,3 +69,4 @@ elif CMD == "stop":
         B["h"] = None
     print("FBOT stopped")
 
+# [AI] 끝

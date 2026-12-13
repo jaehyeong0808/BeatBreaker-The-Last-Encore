@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 장면 연출 보조 액터 코드 초안 생성 후 팀원이 수정
 // BeatBreaker story: runs when a level starts (initial objective, opening lines, flags).
 #pragma once
 
@@ -61,3 +62,4 @@ private:
 	float WalkLeft = 0.f;
 	bool bRan = false;
 };
+// [AI] 끝

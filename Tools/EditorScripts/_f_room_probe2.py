@@ -1,4 +1,5 @@
-﻿import unreal, math
+﻿# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
+import unreal, math
 # L_E practice area: floor height and free distance in 12 directions from a few points (line traces).
 les = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
 if "L_E_Backstage" not in unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world().get_name():
@@ -27,3 +28,4 @@ for (x, y) in ((11780, -2100), (11650, -2000), (11900, -1950), (12050, -2100), (
     print("P(%d,%d) floor %s %s | %s" % (x, y, fz, f[1] if f else "", " ".join(out)))
 
 
+# [AI] 끝

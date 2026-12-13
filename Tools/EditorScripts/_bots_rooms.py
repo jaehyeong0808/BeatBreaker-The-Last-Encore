@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 les = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
@@ -18,3 +19,4 @@ def tr(s, e):
     return round((t[4] - unreal.Vector(*s)).length()) if t and t[0] else None
 for name, p in (("TrainingRoom TP_RobotFight", (11930, -2046, 200)), ("KaneFight", (12935, -1820, 200)), ("Lobby centre", (5500, 0, 150)), ("Lobby2", (6500, 0, 150))):
     print(name, "+X", tr(p, (p[0]+3000, p[1], p[2])), "-X", tr(p, (p[0]-3000, p[1], p[2])), "+Y", tr(p, (p[0], p[1]+3000, p[2])), "-Y", tr(p, (p[0], p[1]-3000, p[2])))
+# [AI] 끝

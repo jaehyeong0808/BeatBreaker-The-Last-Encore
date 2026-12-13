@@ -1,4 +1,5 @@
-﻿import unreal
+﻿# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
+import unreal
 # Debug: on Eve_StandIn in the running PIE world, optionally swap MESH and play ANIM ("" = reference pose)
 ANIM = "/Game/BeatBreaker/Characters/Anims/Hip_Hop_Dancing"
 MESH = "/Game/BeatBreaker/Characters/Leon/leon"
@@ -14,3 +15,4 @@ for a in unreal.GameplayStatics.get_all_actors_of_class(w, unreal.SkeletalMeshAc
             c.stop()
             c.set_animation(None)
         print("set", MESH, ANIM)
+# [AI] 끝

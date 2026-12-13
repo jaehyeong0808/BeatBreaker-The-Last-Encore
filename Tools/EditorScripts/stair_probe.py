@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 # What surfaces surround the green stair corridor (materials of hits in many directions)
 import unreal, math
 w = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world()
@@ -18,3 +19,4 @@ for p in [(9200, 860, 150), (9450, 860, 150), (9700, 860, 200)]:
             seen[k] = seen.get(k, 0) + 1
 for k, v in sorted(seen.items(), key=lambda kv: -kv[1]):
     print("%4d  %-40s %s" % (v, k[0], k[1]))
+# [AI] 끝

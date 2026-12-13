@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # 2026-12-11: no "press a button" clip in the project -> build one (re-runnable).
 # BB_Kane_PressButton = MM_Idle_Mixamo for the whole body; the right arm is solved with a two-bone IK so the right
 # hand reaches forward to a wall button at chest height, gives a short push, holds, and returns to the idle pose.
@@ -97,3 +98,4 @@ for t in (0.0, 0.3, 0.5, 0.6, 0.7, 0.9, 1.1, L):
     v = AP.get_bone_pose(p, "RightHand", W).translation
     e = AP.get_bone_pose(p, "RightForeArm", W).translation
     print("press t=%.2f RightHand (%.0f, %.0f, %.0f) elbow (%.0f, %.0f, %.0f)" % (t, v.x, v.y, v.z, e.x, e.y, e.z))
+# [AI] 끝

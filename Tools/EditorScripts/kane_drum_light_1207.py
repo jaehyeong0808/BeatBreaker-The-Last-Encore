@@ -1,4 +1,5 @@
-﻿# 2026-12-07 (37장): warm spot over Kane's drum throne so he reads from the stage (kit is dark behind the toms).
+﻿# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
+# 2026-12-07 (37장): warm spot over Kane's drum throne so he reads from the stage (kit is dark behind the toms).
 # Turned on with EveWorkLight (Act_StageCast lights_on) and off at rehearsal_start.
 import unreal
 w = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world()
@@ -25,3 +26,4 @@ def add(act, prop):
 add("Act_StageCast", "lights_on")
 add("Act_RehearsalStart", "lights_off")
 print("KaneDrumLight", L.get_actor_location(), lc.get_editor_property("intensity"))
+# [AI] 끝

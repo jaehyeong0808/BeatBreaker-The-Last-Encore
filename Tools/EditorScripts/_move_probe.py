@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, builtins, math
 # PIE probe for the "player walks in an arc" report: holds a W-like input (camera-forward, like DoMove)
 # for SECS seconds from a start spot and logs control yaw / actor yaw / velocity yaw, so any code that
@@ -57,3 +58,4 @@ if CMD == "start":
 else:
     st = builtins._bb_move
     print("\n".join(st["log"]))
+# [AI] 끝

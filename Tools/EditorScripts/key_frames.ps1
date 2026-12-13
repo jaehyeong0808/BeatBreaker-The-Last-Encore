@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 param([string]$Key = "A", [string]$Pos = "5244,300,100,0", [int]$N = 16, [double]$Step = 0.08, [double]$T0 = 0.4, [string]$Out = "")
 # PIE running: hold KEY at POS and capture N frames, then build a looping GIF (frames_to_gif.ps1).
 # Usage: key_frames.ps1 A "5244,300,100,0" 16 0.08 0.4 Saved\Captures\walk_A.gif
@@ -12,3 +13,4 @@ $new = Get-ChildItem $shots -Filter *.png | ? { $before -notcontains $_.FullName
 $list = Join-Path $env:TEMP "claude_key_frames.txt"; $new | Set-Content $list
 "frames: $($new.Count)"
 if ($Out) { & (Join-Path $s "frames_to_gif.ps1") $list $Out -DelayCs ([int]($Step * 100)) }
+# [AI] 끝

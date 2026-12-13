@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # PIE: sole height (imported bounds bottom) vs floor for Leon and the stand-ins.
 ues = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem)
@@ -23,3 +24,4 @@ for name, a in targets:
         name, mesh.get_name(), lo, s, ("%.2f" % (ib.origin.z - ib.box_extent.z)) if ib else "-", comp, comp + lo * s, floor))
     for bn in ("LeftToeBase", "RightToeBase", "LeftFoot"):
         print("   ", bn, "%.2f" % (sk.get_socket_location(bn).z - (floor or 0)))
+# [AI] 끝

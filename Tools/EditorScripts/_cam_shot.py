@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # PIE: look through a placed camera (optionally with the flashback set shown) and take Saved\Shots\cam_<label>.png
 CAMS, SHOW_FB = "__CAMS__".split(","), __FB__
@@ -16,3 +17,4 @@ c = cams[CAMS[0]]
 pc.set_view_target_with_blend(c, 0.0)
 unreal.SystemLibrary.execute_console_command(w, "HighResShot 1280x720 filename=C:/UE/BeatBreaker/Asset_Test/Saved/Shots/cam_%s.png" % CAMS[0])
 print("CAMSHOT", CAMS[0])
+# [AI] 끝

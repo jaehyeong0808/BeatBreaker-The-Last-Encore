@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 w = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world()
 def fl(x, y):
@@ -10,3 +11,4 @@ xs = list(range(-600, 5000, 150))
 print("      " + "".join(str((x // 100) % 10) for x in xs))
 for y in range(2800, -2900, -200):
     print("%6d" % y + "".join(fl(x, y) for x in xs))
+# [AI] 끝

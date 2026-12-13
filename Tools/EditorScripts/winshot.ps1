@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 param([string]$Out = "C:\UE\BeatBreaker\Asset_Test\Saved\Shots\win.jpg", [int]$Count = 1, [int]$IntervalMs = 0, [double]$Scale = 0.5)
 # Captures the Unreal Editor main window even when other windows cover it (PrintWindow, PW_RENDERFULLCONTENT).
 # With -Count > 1 writes <Out>_00.jpg, _01.jpg ... every IntervalMs.
@@ -27,3 +28,4 @@ for ($i = 0; $i -lt $Count; $i++) {
   $s.Save($p, [Drawing.Imaging.ImageFormat]::Jpeg); $s.Dispose()
   if ($IntervalMs -gt 0) { Start-Sleep -Milliseconds $IntervalMs }
 }
+# [AI] 끝

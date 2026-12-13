@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Set story flags and take HighResShots at fixed times afterwards, all inside the game (no remote-call delay).
 # Edit FLAGS / SHOTS below (or copy). Shots: (seconds after the flags, file name in Saved/Captures/light).
@@ -19,3 +20,4 @@ def tick(dt):
         unreal.unregister_slate_post_tick_callback(state["h"])
 state["h"] = unreal.register_slate_post_tick_callback(tick)
 print("flags set", FLAGS, "shots", [s[1] for s in SHOTS])
+# [AI] 끝

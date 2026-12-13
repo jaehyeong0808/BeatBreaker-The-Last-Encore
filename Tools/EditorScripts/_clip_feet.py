@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, math
 # Which way do the feet slide in each locomotion clip (component space)? The planted (lowest) foot must move opposite
 # to the travel direction. Also lists the blend space samples. Mesh space: +Y = character forward for UE mannequin
@@ -34,3 +35,4 @@ for a in clips:
     fx = hips.rotation.get_axis_x()
     print("%-36s len %.2f  planted-foot slide per s (x %.0f, y %.0f)  hips fwd (%.2f, %.2f, %.2f)" % (
         a.get_name(), L, sx / L, sy / L, fx.x, fx.y, fx.z))
+# [AI] 끝

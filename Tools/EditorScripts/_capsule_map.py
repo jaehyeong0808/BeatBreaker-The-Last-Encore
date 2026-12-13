@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Debug: where would the player capsule be blocked at body/head height (above the 45 cm step-up)?
 # For each cell: find the floor below ZTOP, then overlap a capsule from floor+47 to floor+188 (radius 36).
@@ -47,3 +48,4 @@ while x >= X0:
     x -= STEP
 for k, v in LEGEND.items():
     print("  %s = %s" % (v, k))
+# [AI] 끝

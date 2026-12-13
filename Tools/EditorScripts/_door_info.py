@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Prints BBLevelDoor / BBAutoDoor actors in the loaded editor world with their key settings.
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
@@ -23,3 +24,4 @@ for a in eas.get_all_level_actors():
         sm = comp.static_mesh
         o, e = comp.get_local_bounds() if hasattr(comp, "get_local_bounds") else (None, None)
         print("   comp", comp.get_name(), sm.get_name() if sm else None, comp.get_world_location(), comp.get_world_rotation().yaw, e)
+# [AI] 끝

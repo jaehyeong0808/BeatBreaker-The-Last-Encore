@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, math
 # (2026-12-12) Radio call portrait for Kane (feedback: "왼쪽에 케인의 모습, 실제 무전기를 입에 대고 무전하는 것처럼").
 # Comms-window style: the HUD shows a live picture of the caller on the left while the player keeps walking.
@@ -305,3 +306,4 @@ mon.set_editor_property("show_when_ended", [])   # the cover was already hidden 
 
 les.save_current_level()
 print("radio portrait set:", len(shown), "filmed actors; Trig_Radio1 lines", [str(l.get_editor_property("style")) for l in lines])
+# [AI] 끝

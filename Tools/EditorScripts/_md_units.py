@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 sme = unreal.get_editor_subsystem(unreal.StaticMeshEditorSubsystem)
 sm = unreal.load_asset("/Game/BB_Layout/BB_Backstage_Layout/StaticMeshes/BB_02___Fittings_and_signage_001")
@@ -17,3 +18,4 @@ eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
 fit = [a for a in eas.get_all_level_actors() if a.get_actor_label() == "BB_02___Fittings_and_signage_001"][0]
 print("actor xf", fit.get_actor_location(), fit.get_actor_rotation(), fit.get_actor_scale3d())
 print("pg count", md.get_polygon_group_count(), "materials on mesh", len(sm.static_materials))
+# [AI] 끝

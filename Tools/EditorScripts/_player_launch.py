@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Debug: hold "forward" movement input on the PIE player for ~1.5 s (per-tick callback) and take a HighResShot mid-run
 SHOT = "C:/UE/BeatBreaker/Asset_Test/Saved/Captures/light/leon_run3.png"
@@ -15,3 +16,4 @@ def tick(dt):
         unreal.unregister_slate_post_tick_callback(state["h"])
 state["h"] = unreal.register_slate_post_tick_callback(tick)
 print("holding forward")
+# [AI] 끝

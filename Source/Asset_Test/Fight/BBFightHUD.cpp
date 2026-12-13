@@ -1,4 +1,5 @@
-﻿#include "Fight/BBFightHUD.h"
+﻿// [AI: Claude, ChatGPT] 시작 - 전투 HUD(판정 표시·게이지·점수·공연 평가) 코드 초안 생성 후 팀원이 수정
+#include "Fight/BBFightHUD.h"
 
 #include "Fight/BBBeatFight.h"
 #include "Blueprint/WidgetTree.h"
@@ -1209,3 +1210,4 @@ void UBBFightHUD::TickResult(const ABBBeatFight* F)
 		FMath::RoundToInt(V.Accuracy * 100.f), V.Counts[0], V.Counts[1], V.Counts[2], V.Counts[3], V.MaxCombo, V.Just, V.Hurt)));
 	ResultHint->SetText(FText::FromString(Age > 1.5f ? FString(TEXT("Enter · 클릭  —  계속")) : FString()));
 }
+// [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, wave, struct, math, random, os
 # Fight / radio / monitor / flashback sounds, synthesised here (no outside assets) -> /Game/BeatBreaker/Audio/Sfx  (2026-12-04)
 RATE = 44100
@@ -273,3 +274,4 @@ for name, (fn, level, loop) in SOUNDS.items():
     sw.set_editor_property("looping", loop)
     unreal.EditorAssetLibrary.save_asset(p)
     print("sfx", name, "%.2fs" % sw.get_editor_property("duration"), "loop" if loop else "")
+# [AI] 끝

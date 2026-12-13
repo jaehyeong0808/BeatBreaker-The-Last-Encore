@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # PIE: auto-play a beat fight for SECS seconds (attack every beat, skills Q/E/R when possible) to reach later sections.
 LABEL, SECS, BEAT = "__LABEL__", __SECS__, __BEAT__
@@ -31,3 +32,4 @@ def tick(dt):
 
 st["h"] = unreal.register_slate_post_tick_callback(tick)
 print("AUTOFIGHT armed", LABEL)
+# [AI] 끝

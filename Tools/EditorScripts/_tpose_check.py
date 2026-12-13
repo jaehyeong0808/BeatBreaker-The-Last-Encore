@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Is an anim stuck in the ref (T) pose? Compare LeftArm / LeftForeArm local rotation over time with the ref pose.
 eal = unreal.EditorAssetLibrary
@@ -32,3 +33,4 @@ for n in sorted(names):
         vs_idle = ang(qs[1], rot(ref_anim, bone, 0.5))
         vals.append("%s span %.0f vsIdle %.0f" % (bone, span, vs_idle))
     print("TP %-34s %5.2fs  %s" % (n, L, " | ".join(vals)))
+# [AI] 끝

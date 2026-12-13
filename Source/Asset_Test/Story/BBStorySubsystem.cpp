@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 대사·자막·카메라·큐·플래그 데이터 재생(컷씬 재생기) 코드 초안 생성 후 팀원이 수정
 #include "Story/BBStorySubsystem.h"
 
 #include "Story/BBInteractSpot.h"
@@ -1941,3 +1942,4 @@ void UBBStorySubsystem::EndBeatSession(bool bCompleted)
 		Spot->FinishBeat(this);
 	}
 }
+// [AI] 끝

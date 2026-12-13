@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # (2026-12-12 feedback 7, user screenshot: small things floating around Kane's drum kit on the main stage.)
 # The stage equipment layout (BB_02_STAGE_EQUIPMENT_NoKeys_NoDrums: the team's drums / keys already cut out) still holds
@@ -55,3 +56,4 @@ eal.save_loaded_asset(sm)
 comp.set_static_mesh(sm)
 les.save_current_level()
 print("BB_02_STAGE_EQUIPMENT ->", sm.get_name())
+# [AI] 끝

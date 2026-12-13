@@ -1,4 +1,5 @@
-﻿// BeatBreaker beat fight (2026-12-04): replaces the stand-in "beat performance" of a spot with a real fight on the music.
+﻿// [AI: Claude, ChatGPT] 시작 - 박자 판정·콤보·회피·BREAK 게이지·상대 패턴 등 박자 전투 코드 초안 생성 후 팀원이 수치·동작 수정
+// BeatBreaker beat fight (2026-12-04): replaces the stand-in "beat performance" of a spot with a real fight on the music.
 //  - Start: a staged intro (camera shots on the beat, name card, the opponent's taunt), then a 4-beat count-in
 //    (drum-stick clicks, "4 3 2 1", BREAK) and control comes back on a downbeat. A retry uses only the count-in.
 //  - Every opponent attack is announced (red ring that closes in on the strike beat + drum hit on each prep beat)
@@ -1161,3 +1162,4 @@ private:
 	void TickEncoreCamera(float Dt);
 	void EndEncoreCamera(bool bInstant);
 };
+// [AI] 끝

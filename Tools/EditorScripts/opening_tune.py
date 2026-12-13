@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # Live-tune the running opening cutscene in PIE. __STEP__ = "index|field=value|field=value" (vectors as x,y,z)
 STEP = "__STEP__"
@@ -22,3 +23,4 @@ for kv in parts[1:]:
 shots[idx] = s
 oc.set_editor_property("shots", shots)
 print("shot", idx, "->", STEP, "| state", oc.get_state_name(), "t=%.1f" % oc.get_time())
+# [AI] 끝

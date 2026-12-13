@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, builtins
 les = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
 w = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world()
@@ -25,3 +26,4 @@ def tick(dt):
         unreal.SystemLibrary.execute_console_command(w, "HighResShot 1280x720")
         st["n"] += 1; st["t"] = 0.0
 st["h"] = unreal.register_slate_post_tick_callback(tick)
+# [AI] 끝

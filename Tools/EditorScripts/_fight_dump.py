@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Dump the animation / skill / tutorial settings of every BBBeatFight in the open editor map.
 w = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world()
@@ -32,3 +33,4 @@ for a in unreal.GameplayStatics.get_all_actors_of_class(w, unreal.BBBeatFight):
         print("  sec%d %s bpm %.1f first %.3f start %.2f loop %.2f-%.2f goal %.0f endHP %.2f pattern %s music %s" % (
             i, s.label, s.bpm, s.first_beat, s.music_start, s.loop_start, s.loop_end, s.goal, s.end_health_fraction,
             [str(m).split(".")[-1] for m in s.pattern], nm(s.music)))
+# [AI] 끝

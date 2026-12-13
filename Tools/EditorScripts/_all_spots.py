@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Every BBInteractSpot in the four story maps (+ ad kiosks / boards in L_A): label, location, prompt, flags, lines, shots.
 les = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
@@ -26,3 +27,4 @@ for m in ("L_A_EntrancePlaza", "L_B_Lobby", "L_CD_Hall", "L_E_Backstage"):
                 o, e = a.get_actor_bounds(False)
                 print("PROP %s mesh %s loc (%.0f,%.0f,%.0f) rot %.0f ext (%.0f,%.0f,%.0f) mats %s" % (
                     lab, mesh, o.x, o.y, o.z, a.get_actor_rotation().yaw, e.x, e.y, e.z, [x.get_name() if x else None for x in smc.get_materials()]))
+# [AI] 끝

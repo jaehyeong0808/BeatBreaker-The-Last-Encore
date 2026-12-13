@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # (2026-12-07 home) User feedback on the 12-06/07 team anims:
 #  - counter (right-click) back to the earlier Mma_Kick (hit 0.967)
@@ -20,3 +21,4 @@ for a in unreal.GameplayStatics.get_all_actors_of_class(w, unreal.Actor):
         print(a.get_actor_label(), "yaw", r.yaw, "->", a.get_actor_rotation().yaw)
 les = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
 print("saved", les.save_current_level())
+# [AI] 끝

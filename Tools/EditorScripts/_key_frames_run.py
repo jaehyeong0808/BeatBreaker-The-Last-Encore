@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, builtins
 # PIE: teleport the player to POS (x,y,z,yaw), hold KEY (Enhanced Input), take N "shot showui" frames every STEP s
 # starting at T0 (visual check of a locomotion direction). Frames -> Saved\Screenshots\WindowsEditor.
@@ -25,3 +26,4 @@ def tick(dt):
 
 st["h"] = unreal.register_slate_post_tick_callback(tick)
 print("key frames", KEY, POS)
+# [AI] 끝

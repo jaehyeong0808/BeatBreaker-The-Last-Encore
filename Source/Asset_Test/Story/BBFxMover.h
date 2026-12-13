@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 사고 회상 연출용 이동·효과 액터 코드 초안 생성 후 팀원이 수정
 // Copyright Epic Games, Inc. All Rights Reserved.
 
 #pragma once
@@ -168,3 +169,4 @@ private:
 	float ShakeTime = -1.f;
 	float ShakeScale = 0.f;
 };
+// [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Test (PIE, title screen on): move the PIE TitleCam through framing / exposure options and take a UI shot of each.
 # OPTS = [(name, (x,y,z), (lookx,looky,lookz), fov, ev_bias or None, vignette or None), ...]
@@ -49,3 +50,4 @@ def run():
 
 
 run()
+# [AI] 끝

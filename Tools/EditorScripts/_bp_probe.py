@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 for p in ["/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter", "/Game/ThirdPerson/Blueprints/BP_ThirdPersonGameMode"]:
     bp = unreal.load_asset(p)
@@ -13,3 +14,4 @@ for p in ["/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter", "/Game/ThirdPe
     else:
         print("  default pawn:", cdo.get_editor_property("default_pawn_class"))
 print([n for n in dir(unreal) if "Retarget" in n or n.startswith("IKRig")])
+# [AI] 끝

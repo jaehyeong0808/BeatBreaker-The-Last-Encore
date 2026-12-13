@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 w = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_game_world()
 for a in unreal.GameplayStatics.get_all_actors_of_class(w, unreal.Light):
@@ -14,3 +15,4 @@ smc = fit.get_component_by_class(unreal.StaticMeshComponent)
 mesh = smc.static_mesh
 print("nanite", mesh.get_editor_property("nanite_settings").get_editor_property("enabled"), "mobility", smc.get_editor_property("mobility"), "cast_shadow", smc.get_editor_property("cast_shadow"), "dfl", smc.get_editor_property("affect_distance_field_lighting"))
 print("mat slot3", smc.get_material(3).get_name())
+# [AI] 끝

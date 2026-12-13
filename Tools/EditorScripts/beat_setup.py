@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # Beat sync + beat performance (C++ 2026-12-04, 20장). Run with L_B loaded (pie loadB), after char_story_anims.
 #  - Music actions start the beat clock (BPM / first downbeat from BeatBreaker_흐름.txt, EDM first bar 1.446 s).
 #  - Kane / Eve kick loops: one kick per bar, the foot peak (0.967 s into Mma_Kick) on the downbeat.
@@ -72,3 +73,4 @@ fin.set_editor_property("lines", lines)
 
 les.save_all_dirty_levels()
 print("beat setup done")
+# [AI] 끝

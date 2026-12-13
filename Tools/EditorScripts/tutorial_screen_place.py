@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # 2026-12-11 feedback on the practice area (흐름 5) - re-runnable, L_E_Backstage, outliner folder "Tutorial_Sync".
 #  - SyncScreen_Rehearsal: big ECHO MOTION SYNC wall screen behind the practice robot (C++ ABBSyncScreen), fed by Fight_Rehearsal
 #  - the robot takes no damage before the last step (C++); its health is now the old "last step" half (200)
@@ -173,3 +174,4 @@ spot.set_editor_property("lines", [
 les.save_current_level()
 print("check:", [str(x.get_editor_property("screen_cue")) for x in fight.get_editor_property("tutorial_echo_lines")], str(done.get_editor_property("lines")[0].get_editor_property("screen_cue")))
 print("tutorial sync placed:", [a.get_actor_label() for a in eas.get_all_level_actors() if str(a.get_folder_path()) == FOLDER])
+# [AI] 끝

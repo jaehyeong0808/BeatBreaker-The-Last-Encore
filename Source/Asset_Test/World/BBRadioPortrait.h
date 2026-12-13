@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 무전 초상 화면 코드 초안 생성 후 팀원이 수정
 // Radio call portrait (2026-12-12): a live picture of the person on the other end of the radio, shown by the story HUD
 // on the left of the screen while a RADIO line plays and the player keeps walking (comms-window style, like the
 // picture-in-picture radio calls of many action games).
@@ -64,3 +65,4 @@ protected:
 	bool bActive = false;
 	int32 AnimState = -1;   // 0 listen, 1 talk
 };
+// [AI] 끝

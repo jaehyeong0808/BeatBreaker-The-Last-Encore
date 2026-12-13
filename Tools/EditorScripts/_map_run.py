@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 # ASCII floor plan: per 50cm cell, '#' = something solid at chest height above the floor, digit = floor height class.
 import unreal
 w = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world()
@@ -25,3 +26,4 @@ for y in range(Y0, Y1, S):
         else:
             row += "%d" % max(0, min(9, int(round(fz / 45.0))))
     print("%6d " % y + row)
+# [AI] 끝

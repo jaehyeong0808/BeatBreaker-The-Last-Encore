@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 사고 회상 연출용 이동·효과 액터 코드 초안 생성 후 팀원이 수정
 // Copyright Epic Games, Inc. All Rights Reserved.
 
 #include "Story/BBFxMover.h"
@@ -406,3 +407,4 @@ void ABBFxMover::Tick(float DeltaSeconds)
 		}
 	}
 }
+// [AI] 끝

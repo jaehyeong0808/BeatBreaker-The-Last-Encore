@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 w = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_game_world()
 def tr(s, e):
@@ -8,3 +9,4 @@ for p in ((4030, 2438), (4030, 2300), (4030, 2000), (4485, -390), (4485, 1365)):
     print(p, "floor", tr((p[0], p[1], 600), (p[0], p[1], -500)))
 pawn = unreal.GameplayStatics.get_player_controller(w, 0).get_controlled_pawn()
 print("pawn", pawn.get_actor_location(), pawn.get_velocity())
+# [AI] 끝

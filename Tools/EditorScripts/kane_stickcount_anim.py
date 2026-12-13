@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, math
 # (2026-12-13, handover 61) Kane's count-in with his drumsticks (user: "he claps his palms; a drummer clicks the sticks").
 # MX_K_SitHighClap brought the palms together over his head. New clip BB_Kane_StickCount, built from the drum-throne pose
@@ -218,3 +219,4 @@ if fe:
     fe[0].set_editor_property("count_anim_hit_period", HITS[1] - HITS[0])
     les.save_current_level()
     print("Fight_Eve count anim ->", a.get_name())
+# [AI] 끝

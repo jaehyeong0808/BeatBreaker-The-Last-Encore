@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, math
 # (2026-12-13, handover 57) "arms hanging down sink into the body": the retargeted idles hang the hands ~22 cm from the body
 # axis, inside the jackets / hoodie / sweater of our characters. These copies open both upper arms at the shoulder
@@ -135,3 +136,4 @@ kane_listen()
 make(AN + "Retargeted/MM_Idle_Mixamo", D + "BB_Idle_ArmsOut", 9.0)
 make(AN + "Fight/Standing_Idle_Mixamo", D + "BB_Stand_ArmsOut", 9.0)
 make(D + "MX_E_Rejected", D + "BB_E_Rejected_AO", 7.0)
+# [AI] 끝

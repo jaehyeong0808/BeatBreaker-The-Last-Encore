@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # 2026-12-06: feet floated while walking/jogging. On Leon's skeleton the root bone IS "Hips", so
 # "Force Root Lock" on the locomotion clips pinned the hips at the reference-pose height (98.9 cm) instead of the
@@ -45,3 +46,4 @@ for n in NAMES:
     zs = [v.z for v in pos]
     print("%-32s keys %d drift (%.1f, %.1f) -> 0, centre shift (%.1f, %.1f), hips x %.1f..%.1f y %.1f..%.1f z %.1f..%.1f" % (
         n, nk, d.x, d.y, mx, my, min(v.x for v in new), max(v.x for v in new), min(v.y for v in new), max(v.y for v in new), min(zs), max(zs)))
+# [AI] 끝

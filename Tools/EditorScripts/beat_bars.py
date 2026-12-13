@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # Blender headless: per-bar loudness / kick strength on the beat grid, to find the intro, drops and a loop section.
 # blender -b --factory-startup --python Tools\ZoneA\beat_bars.py -- file.wav bpm first_beat [bars]
 import sys, wave
@@ -29,3 +30,4 @@ for bar in range(nb):
         off += float(np.abs(lp(y)).mean())
     out.append("%3d %6.2fs rms %.3f kick %.2f" % (bar, s, rms, on / (off + 1e-9)))
 print("BARS\n" + "\n".join(out))
+# [AI] 끝

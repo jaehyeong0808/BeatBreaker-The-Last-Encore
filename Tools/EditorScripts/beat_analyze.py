@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # Blender headless: tempo / first-beat / beat-clarity analysis of WAV files (numpy, no extra installs).
 # "C:\Program Files\Blender Foundation\Blender 4.5\blender.exe" -b --factory-startup --python Tools\ZoneA\beat_analyze.py -- a.wav b.wav ...
 # For each file: BPM (autocorrelation of the kick-band onset envelope), phase of beat 0 (first beat time) and
@@ -72,3 +73,4 @@ for path in args:
         print("PROF %s %s %s" % (path.split("\\")[-1][:10], name, "".join(" .:-=+*#%@"[min(9, int(v * 9.99))] for v in prof)))
     print("BEAT %s | bpm %.2f | beat %.4fs | phase %.3fs | first strong beat %.3fs | clarity on/off %.2f | offbeat %.2f | len %.1fs" % (
         path.split("\\")[-1], best, period, pbest, first, on / (off + 1e-9), half / (off + 1e-9), len(a) / sr))
+# [AI] 끝

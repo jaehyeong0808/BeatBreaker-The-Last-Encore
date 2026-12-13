@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 무대 동기화 스크린(기록 복원 진행 표시) 코드 초안 생성 후 팀원이 수정
 // BeatBreaker: the big "ECHO MOTION SYNC" wall screen of the practice area (흐름 5, 2026-12-11).
 // The rehearsal compares Rion's moves now with the motion signal left from the accident day:
 //  - Standby   : power is back, waiting for the practice robot
@@ -147,3 +148,4 @@ private:
 	FBBSyncScreenState S;
 	bool bBound = false;
 };
+// [AI] 끝

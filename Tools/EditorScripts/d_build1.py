@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, math
 les = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
@@ -117,3 +118,4 @@ for a in cr:
 sm("SM_Door_Single_01", (XSB + 70, 307, 800), 0.0, "D/ControlRoom", "ControlRoomDoor_Locked")
 les.save_current_level()
 print("actors", len(eas.get_all_level_actors()))
+# [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, math
 # (2026-12-08) Stage side of the smaller kit (after kane_drums_fix_1208 and kane_drum_play_1208):
 #  - TP_KaneDrums onto the scaled throne (seat top 48.8 cm above the riser), Kane still faces the audience.
@@ -85,3 +86,4 @@ add_list("Act_StageCast", "show_actors", sticks)
 add_list("Act_ReunionFreeKane", "show_actors", sticks)
 add_list("Act_Reunion3", "hide_actors", sticks)
 add_list("Act_RehearsalStart", "hide_actors", sticks)
+# [AI] 끝

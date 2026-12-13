@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 w = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world()
 mel = unreal.MaterialEditingLibrary
@@ -31,3 +32,4 @@ for p in ("/Game/BeatBreaker/Materials/MI_BB_CRTBackground_Hole",):
     print(p, "parent", m.get_editor_property("parent").get_path_name())
     print("  scalars", [str(x) for x in mel.get_scalar_parameter_names(m)])
     print("  vectors", [(str(x), mel.get_material_instance_vector_parameter_value(m, x)) for x in mel.get_vector_parameter_names(m)][:30])
+# [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # PIE: wait (per-frame callback) until the current story line contains 손 떼, then take a 3D shot and a UI shot.
 SUB, NAME, DELAY = "손 떼", "fb_kane", 0.7
@@ -30,3 +31,4 @@ def tick(dt):
 
 state["h"] = unreal.register_slate_post_tick_callback(tick)
 print("SHOTLINE armed", NAME)
+# [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, builtins, math
 # Real key path: Enhanced Input console "Input.+key KEY" / "Input.-key KEY" (goes through IMC_Default -> IA_Move
 # -> the character's Move binding), held for SECS seconds; logs control/actor/velocity yaw.  CMD: start | stat.
@@ -44,3 +45,4 @@ if CMD == "start":
     print("key probe", KEY)
 else:
     print("\n".join(builtins._bb_key["log"]))
+# [AI] 끝

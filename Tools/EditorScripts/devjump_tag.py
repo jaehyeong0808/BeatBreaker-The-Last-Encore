@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # (2026-12-13) Developer key F9 (UBBStorySubsystem::DevJumpToRadio) puts the player on the TargetPoint tagged
 # BBDevJumpRadio: MK_BB_ShortcutAfterLogs, in the archive in front of the side door (Gate_Shortcut), facing it.
 import unreal
@@ -16,3 +17,4 @@ for a in eas.get_all_level_actors():
 if not done:
     raise RuntimeError("MK_BB_ShortcutAfterLogs not found (open L_E_Backstage)")
 unreal.get_editor_subsystem(unreal.LevelEditorSubsystem).save_current_level()
+# [AI] 끝

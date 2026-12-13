@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Which skeleton / length do the candidate fight + door animations use?
 paths = [
@@ -24,3 +25,4 @@ for p in paths:
     print("%-48s %-28s len %.3f skel %s" % (p.split("/")[-1], type(a).__name__, ln, sk.get_path_name() if sk else None))
 ns = unreal.load_asset("/Game/Variant_Combat/VFX/NS_Damage")
 print("NS_Damage", ns)
+# [AI] 끝

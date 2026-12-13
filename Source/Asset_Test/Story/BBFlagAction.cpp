@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 플래그에 따른 조명·액터·음악·화면 페이드 변경과 상태 복원 코드 초안 생성 후 팀원이 수정
 #include "Story/BBFlagAction.h"
 
 #include "Story/BBStorySubsystem.h"
@@ -530,3 +531,4 @@ void ABBFlagAction::Tick(float DeltaSeconds)
 		SetActorTickEnabled(false);
 	}
 }
+// [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, os
 # 2026-12-06: imports the real punch hits (Tools\Sfx\Punch, made by sfx_punch_make with Blender) to
 # /Game/BeatBreaker/Audio/Sfx/SW_BB_PunchH_0..4 / SW_BB_PunchL_0..4, and the finale song Exhilarate
@@ -27,3 +28,4 @@ for t in tasks:
     for p in t.get_editor_property("imported_object_paths"):
         a = unreal.load_asset(p)
         print("imported", p, "%.2fs" % a.get_editor_property("duration"))
+# [AI] 끝

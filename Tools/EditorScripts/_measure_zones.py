@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Debug: size of each level (all static meshes) and of the Blender zone meshes in L_E, to compare with BeatBreaker_흐름.txt.
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
@@ -24,3 +25,4 @@ for lvl, (mn, mx, n) in by_level.items():
     print("LEVEL %-22s n=%4d  X %7.0f..%7.0f (%5.0f)  Y %7.0f..%7.0f (%5.0f)  Z %6.0f..%6.0f" % (lvl, n, mn.x, mx.x, mx.x - mn.x, mn.y, mx.y, mx.y - mn.y, mn.z, mx.z))
 for lab, mesh, o, e in sorted(zones, key=lambda z: z[0]):
     print("ZONE %-34s %-40s size %5.0f x %5.0f x %4.0f  centre (%6.0f,%6.0f,%5.0f)" % (lab, mesh, 2 * e.x, 2 * e.y, 2 * e.z, o.x, o.y, o.z))
+# [AI] 끝

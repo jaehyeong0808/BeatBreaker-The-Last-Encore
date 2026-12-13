@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # Beat phase of a track with a known BPM (Blender python: blender -b --factory-startup --python beat_phase.py -- file.wav BPM ...)
 # Kick band (35-160 Hz) + full-band onset, fine hop (2.9 ms), folded over the whole track modulo one beat.
 # The fold peak = where the attacks sit. Run it on tracks whose first beat is known to check the offset of the method.
@@ -54,3 +55,4 @@ for i in range(0, len(args), 2):
     best = int(np.argmax(scores))
     print("   bar scores", ["%.0f" % v for v in scores], "-> downbeat at kick + %d beats = %.3f s" % (best, t0 + best * period))
     print("PHASE %-40s %.2f BPM  kick %.3f s (x%.1f)  full %.3f s (x%.1f)" % (path.split("\\")[-1], bpm, res["kick"][0], res["kick"][1], res["full"][0], res["full"][1]))
+# [AI] 끝

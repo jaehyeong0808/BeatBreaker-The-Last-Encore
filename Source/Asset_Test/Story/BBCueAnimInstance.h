@@ -1,4 +1,5 @@
-﻿// Cutscene anim player with cross-fades (2026-12-12 v2, user feedback: flashback / live link / kneel motions "cut").
+﻿// [AI: Claude, ChatGPT] 시작 - 컷씬 큐 애니메이션 재생용 AnimInstance 코드 초안 생성 후 팀원이 수정
+// Cutscene anim player with cross-fades (2026-12-12 v2, user feedback: flashback / live link / kneel motions "cut").
 // Story cues used USkeletalMeshComponent::PlayAnimation (single-node mode), which switches poses instantly. This native
 // anim instance plays one sequence at a time like single-node mode, but blends from the previous pose over a short time
 // (the previous sequence keeps playing during the blend). No anim blueprint asset is needed.
@@ -66,3 +67,4 @@ private:
 	UPROPERTY(Transient)
 	TObjectPtr<UAnimSequenceBase> PrevAnim;
 };
+// [AI] 끝

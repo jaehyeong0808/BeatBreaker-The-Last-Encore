@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # PIE: does the animation drive Kane/Eve's arm bone lengths (Leon proportions) instead of their own mesh?
 # Compares each stand-in's ref-pose bone lengths with the animated distances.
@@ -30,3 +31,4 @@ for label, sk in comps:
     except Exception as e:
         out.append("toe ? %s" % e)
     print("ARMLEN", label, str(sk.skeletal_mesh_asset.get_name()) if sk.skeletal_mesh_asset else None, " | ".join(out))
+# [AI] 끝

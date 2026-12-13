@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # BeatBreaker cutscene pass (2026-12-04), L_E_Backstage. Re-runnable: rebuilds the "Scene4" outliner folder, edits lines in place.
 #  1. Flashback set on the main stage (the night of the accident): Leon / Kane / Eve figures + red warning lights, tagged BBFlashback
 #     (hidden in game, shown only while a flashback line plays) and four sepia cameras. Present-day stand-ins: BBHideInFlashback.
@@ -249,3 +250,4 @@ find("Act_LiveLink").set_editor_property("lines_delay", 0.3)
 
 les.save_all_dirty_levels()
 print("SCENE4 placed", len([a for a in eas.get_all_level_actors() if str(a.get_folder_path()) == FOLDER]))
+# [AI] 끝

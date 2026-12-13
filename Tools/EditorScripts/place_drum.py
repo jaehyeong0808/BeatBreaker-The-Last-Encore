@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 les = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
@@ -39,3 +40,4 @@ for a in acts:
 print("placed", len(acts), "parts; kit size %.0f x %.0f x %.0f" % (mx[0] - mn[0], mx[1] - mn[1], mx[2] - mn[2]), "riser top", top)
 les.save_current_level()
 les.load_level("/Game/BeatBreaker/Maps/L_B_Lobby")
+# [AI] 끝

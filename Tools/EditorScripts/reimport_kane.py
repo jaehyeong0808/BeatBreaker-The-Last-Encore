@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # 2026-12-11: reimport Kane's mesh: right-arm weights mirrored from the left (bl_mirror_arm_weights.py) and all bone rolls aligned to Leon's (bl_fix_bone_roll.py).
 P = "/Game/BeatBreaker/Characters/Kane/kane"
@@ -39,3 +40,4 @@ if m.physics_asset != phys:
     m.set_editor_property("physics_asset", phys)
 unreal.EditorAssetLibrary.save_asset(P)
 print("final", [(str(s.material_slot_name), s.material_interface.get_name() if s.material_interface else None) for s in m.materials], m.physics_asset)
+# [AI] 끝

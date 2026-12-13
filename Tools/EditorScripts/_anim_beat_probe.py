@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Debug: find the hit frame of Mma_Kick (foot farthest from the hips) and the bounce tempo of Hip_Hop_Dancing (Hips height period).
 opt = unreal.AnimPoseEvaluationOptions()
@@ -49,3 +50,4 @@ mins = [s[i][0] for i in range(2, len(z) - 2) if z[i] < z[i - 1] and z[i] <= z[i
 print("hips z minima times", [round(t, 2) for t in mins])
 print("hips z range %.1f" % (max(z) - min(z)))
 print("hips xy start", s[0][1]["Hips"], "end", s[-1][1]["Hips"])
+# [AI] 끝

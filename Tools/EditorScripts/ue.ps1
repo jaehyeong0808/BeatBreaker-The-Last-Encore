@@ -1,4 +1,5 @@
-﻿param([Parameter(Mandatory=$true)][string]$PyFile)
+﻿# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
+param([Parameter(Mandatory=$true)][string]$PyFile)
 $code = [IO.File]::ReadAllText($PyFile)
 $req = @{ name = 'editor_run_python'; arguments = @{ code = $code } } | ConvertTo-Json -Compress -Depth 5
 # Keep the JSON pure ASCII (Korean text -> \uXXXX) and read node's UTF-8 output correctly in Windows PowerShell 5.1.
@@ -16,3 +17,4 @@ $callTool = Join-Path $PSScriptRoot "..\..\.mcp\call-tool.cjs"
 $out = Get-Content $tmp -Raw | & $node $callTool
 Remove-Item $tmp
 try { ($out | ConvertFrom-Json).content | ForEach-Object { $_.text } } catch { $out }
+# [AI] 끝

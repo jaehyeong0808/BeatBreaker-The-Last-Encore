@@ -1,4 +1,5 @@
-﻿import unreal
+﻿# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
+import unreal
 # 흐름 4 (2026-12-04): "객석 입구에 도착하면 … 무대 뒤 위층의 제어실 창에는 보라색 불빛이 켜져있지만 이브의 모습은 보이지 않음."
 # Adds a lit control-room window high on the hall back wall (L_CD, above the stage, X 11788 after the 1.3 scale):
 #   M_BB_WindowGlow (unlit, Color * Glow) + MI_BB_WindowPurple / MI_BB_WindowFrame,
@@ -116,3 +117,4 @@ except Exception as e:
 print("window", glass.get_actor_location(), "light", light.get_actor_location(), light.get_actor_rotation())
 les.set_current_level_by_name("L_B_Lobby")
 print("saved", les.save_all_dirty_levels())
+# [AI] 끝

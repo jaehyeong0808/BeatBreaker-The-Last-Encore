@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, math
 # (2026-12-08) Kane plays the (smaller) kit: rebuilds /Game/BeatBreaker/Characters/Anims/BB_Kane_DrumSit.
 # Same seated pose as kane_drum_sit (legs from MM_Idle_Mixamo bent onto the throne), but the arms now play a simple
@@ -177,3 +178,4 @@ for k, times, vol in (("Kick", KICK, 0.9), ("Snare", SNARE, 0.75), ("Hat", HAT, 
         n += 1
 eal.save_asset(DST)
 print("saved", DST, "hip", HIP_H, "notifies", n)
+# [AI] 끝

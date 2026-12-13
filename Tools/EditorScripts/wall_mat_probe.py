@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 # Trace walls around backstage corridor points and report hit mesh + material
 import unreal
 ues = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem)
@@ -21,3 +22,4 @@ for p in POINTS:
         except Exception as ex:
             mname = "err %s" % ex
         print("  %s: %5.0fcm %-34s face=%d mat=%s" % (dn, dist, actor.get_actor_label() if actor else None, face, mname))
+# [AI] 끝

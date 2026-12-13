@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # Uniform world scale (2026-12-04, user: "로비 뿐만 아니라 전체적으로 좀 크게 해줘. 전투도 하고 해야하니까").
 # Scales every loaded level about the world origin by S, keeping the characters at their real size:
@@ -93,3 +94,4 @@ for lvl in levels:
     print("marked", lvl)
 les.set_current_level_by_name(list(levels)[0] if "L_B_Lobby" not in levels else "L_B_Lobby")
 print("saved", les.save_all_dirty_levels())
+# [AI] 끝

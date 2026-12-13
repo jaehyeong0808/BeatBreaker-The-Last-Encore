@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Spawns the 4 AbandonedPowerPlant door meshes side by side high above the map, takes a shot, deletes them.
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
@@ -13,3 +14,4 @@ ues.set_level_viewport_camera_info(unreal.Vector(3400, 0, 5170), unreal.Rotator(
 w = ues.get_editor_world()
 unreal.SystemLibrary.execute_console_command(w, "HighResShot 1600x600 filename=C:/UE/BeatBreaker/Asset_Test/Saved/Shots/door_variants.png")
 print("spawned", len(made))
+# [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # Fix player getting stuck on the merged Blender detail meshes in L_E (2026-12-04):
 #  - small sign over the narrow stairs to the control room / archive blocked the capsule
@@ -105,3 +106,4 @@ for a in detail:
 print("detail meshes now ignore Pawn; boxes", len(boxes))
 les.set_current_level_by_name("L_B_Lobby")
 print("saved", les.save_all_dirty_levels())
+# [AI] 끝

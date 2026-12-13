@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 STEP = "__STEP__"
 les = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
@@ -38,3 +39,4 @@ else:
             for d in unreal.GameplayStatics.get_all_actors_of_class(w, LevelDoor):
                 d.start_transition()
                 print("transition started on", d.get_name())
+# [AI] 끝

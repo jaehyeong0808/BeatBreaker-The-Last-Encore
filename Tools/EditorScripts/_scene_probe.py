@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
 acts = {a.get_actor_label(): a for a in eas.get_all_level_actors()}
@@ -27,3 +28,4 @@ for l, a in sorted(acts.items()):
         o, e = a.get_actor_bounds(False)
         if max(e.x, e.y) > 40:
             print("SP %-36s (%.0f,%.0f,%.0f) ext (%.0f,%.0f,%.0f)" % (l, o.x, o.y, o.z, e.x, e.y, e.z))
+# [AI] 끝

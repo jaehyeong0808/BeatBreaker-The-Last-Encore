@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, wave, struct, math, random, os
 # (2026-12-13) Cutscene 07 (main-stage reunion) sound effects, synthesised here (no outside assets).
 #   SW_CS07_StageHum    8 s seamless loop: mains hum of the powered rig + fan hiss + faint transformer buzz
@@ -171,3 +172,4 @@ hum_asset.set_editor_property("looping", True)
 unreal.EditorAssetLibrary.save_loaded_asset(hum_asset)
 for t in tasks:
     print("imported", list(t.get_editor_property("imported_object_paths")))
+# [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, math
 # Editor: (re)create temporary review cameras in folder "Review" of the current level. CAMS = [(label, from, to, fov)]
 CAMS = [("Rev_Memorial",(6560,300,200),(6790,779,110),60),("Rev_Merch",(6180,-180,220),(6420,-779,150),62)]
@@ -16,3 +17,4 @@ for label, f, t, fov in CAMS:
     cc.set_editor_property("field_of_view", fov)
     cc.set_editor_property("constrain_aspect_ratio", False)
 print("review cams", len(CAMS))
+# [AI] 끝

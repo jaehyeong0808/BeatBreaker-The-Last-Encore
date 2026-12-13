@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, builtins, math
 # Walk probe: idle 1 s, then DoMove(MOVE) for SECS s. Per tick: lowest foot point above the floor (feet/toes),
 # and where the mesh's root/pelvis is relative to the capsule (does the body drift or turn away from the capsule?).
@@ -75,3 +76,4 @@ else:
             print("%s: lowest-foot min %.1f avg %.1f max %.1f | hips fwd avg %.1f side avg %.1f up avg %.1f (n=%d)" % (
                 tag, min(r[2] for r in rs), sum(r[2] for r in rs) / len(rs), max(r[2] for r in rs),
                 sum(r[3] for r in rs) / len(rs), sum(r[4] for r in rs) / len(rs), sum(r[5] for r in rs) / len(rs), len(rs)))
+# [AI] 끝

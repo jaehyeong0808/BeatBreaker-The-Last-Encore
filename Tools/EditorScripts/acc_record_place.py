@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, math, os
 # (2026-12-13, handover 63) The full accident record after the Eve fight, staged on OUR main stage (user: the teammates' video
 # was rendered in another program and its stage looked different). Script / subtitles / clock times follow the teammates'
@@ -496,3 +497,4 @@ les.save_current_level()
 tot = sum(l.get_editor_property("duration") for l in ACCL)
 print("accident record (engine): %d lines / %d cues, %.1f s; music to the power cut %.1f s" % (
     len(ACCL), sum(len(l.get_editor_property("cues")) for l in ACCL), tot, sum(l.get_editor_property("duration") for l in ACCL[:17])))
+# [AI] 끝

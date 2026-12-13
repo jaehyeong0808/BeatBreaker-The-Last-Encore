@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 무전 초상 화면 코드 초안 생성 후 팀원이 수정
 #include "World/BBRadioPortrait.h"
 
 #include "Animation/AnimationAsset.h"
@@ -69,3 +70,4 @@ void ABBRadioPortrait::SetCallState(bool bInActive, bool bTalking)
 		Mesh->SetPosition(FMath::FRandRange(0.f, Anim->GetPlayLength()), false);
 	}
 }
+// [AI] 끝

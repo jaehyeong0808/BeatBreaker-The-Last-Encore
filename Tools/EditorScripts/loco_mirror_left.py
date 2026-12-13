@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, os, shutil
 # 2026-12-06: "A 키가 이상해". The strafe-LEFT clips are not the mirror of the strafe-RIGHT ones: in Walk_Left /
 # Jog_Left the hips, chest and feet are turned ~75 deg to the RIGHT (same side as in the Right clips), so moving left
@@ -96,3 +97,4 @@ for g in ("Walk", "Jog"):
     unreal.EditorAssetLibrary.save_loaded_asset(dst, False)
     print("%s <- mirror of %s: %d keys, %.2f s (was %.2f s), plane x %.2f (LeftUpLeg %.1f, RightUpLeg %.1f)" % (
         dst.get_name(), src.get_name(), nk, dst.get_play_length(), L, plane, lx, rx))
+# [AI] 끝

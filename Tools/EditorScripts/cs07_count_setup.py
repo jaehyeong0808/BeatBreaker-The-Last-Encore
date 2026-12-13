@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # (2026-12-13) Rehearsal start (flow file 9, lines 410-426), after cutscene 07:
 #  - Kane's count-in is SHOWN: Fight_Eve holds FightEve_Cam_Count on Kane during the 1-2-3-4, he clicks his sticks over his
@@ -49,3 +50,4 @@ rs.set_editor_property("lines", ls)
 
 les.save_current_level()
 print("count shot", cam.get_actor_location(), "lines in RehearsalStart", len(ls), "EveS1 lock", e1.get_editor_property("lock_player") if True else "")
+# [AI] 끝

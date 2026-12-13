@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 at = unreal.AssetToolsHelpers.get_asset_tools()
 mel = unreal.MaterialEditingLibrary
@@ -25,3 +26,4 @@ for a in eas.get_all_level_actors():
         n += 1
 les.save_current_level()
 print("darkened", n)
+# [AI] 끝

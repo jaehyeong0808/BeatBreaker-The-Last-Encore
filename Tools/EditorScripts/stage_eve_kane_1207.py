@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # 2026-12-07 (37장): stage arrival — meet Eve by interaction, Kane seated at the drum kit.
 #  - Trig_StageCenter is switched off (needs a flag nobody sets); Spot_MeetEve (F near Eve) sets stage_center_reached.
 #  - TP_KaneDrums moves onto the drum throne; drum actions play BB_Kane_DrumSit without floor snap
@@ -65,3 +66,4 @@ for n in ("Spot_MeetEve", "Trig_StageCenter", "TP_KaneDrums", "Spot_TalkKane"):
     a = spot if n == "Spot_MeetEve" else acts[n]
     print(n, a.get_actor_location())
 print("lines:", [l.get_editor_property("text") for l in r1.get_editor_property("lines")[:2]])
+# [AI] 끝

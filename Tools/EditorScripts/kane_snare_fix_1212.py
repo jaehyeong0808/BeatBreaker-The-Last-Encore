@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal
 # (2026-12-12 v3, user: "드럼 치는 케인 ... 드럼에 다리가 묻혀있어")
 # The snare in front of Kane's throne was 72 cm across (twice a real snare even after the 0.58 kit scale) with its head
@@ -141,3 +142,4 @@ if top:
     top.tags = [t for t in top.tags if str(t) != "bbhidden1212"] + [unreal.Name("bbhidden1212")]
 les.save_current_level()
 print("snare head now at", P1, "bottom", bottom)
+# [AI] 끝

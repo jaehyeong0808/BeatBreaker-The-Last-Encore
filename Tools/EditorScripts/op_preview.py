@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # Opening cutscene preview during PIE (after title skip): pose the player with an anim at a time, optional phone, camera.
 # __ANIM__ = asset path or "abp" (back to anim blueprint); __TIME__ seconds; __CAM__ "x,y,z,pitch,yaw,fov" or "";
 # __PHONE__ = "x,y,z,roll,pitch,yaw" relative to the LeftHand bone, or "" (none) ; __SOCKET__ bone name
@@ -30,3 +31,4 @@ if CAM:
     cam.set_world_location_and_rotation(unreal.Vector(v[0], v[1], v[2]), unreal.Rotator(roll=0.0, pitch=v[3], yaw=v[4]), False, True)
     cam.set_editor_property("field_of_view", v[5] if len(v) > 5 else 40.0)
 print("preview", ANIM, TIME, CAM, PHONE)
+# [AI] 끝

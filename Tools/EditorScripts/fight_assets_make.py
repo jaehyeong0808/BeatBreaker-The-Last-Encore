@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, os
 # Fight / live-monitor materials + new music import (2026-12-04).
 #  M_BB_Ring      translucent unlit ring on the 100x100 plane: Color, Alpha, Thickness (fraction of radius), Fill
@@ -183,3 +184,4 @@ for n in ("SW_CyborgNinja", "SW_VolatileReaction"):
     unreal.log("BBFA music %s -> %s %s" % (n, a, a.get_editor_property("duration") if a else "-"))
 for n in ("M_BB_Ring", "M_BB_HitFlash", "M_BB_LiveScreen"):
     unreal.log("BBFA mat %s %s" % (n, eal.does_asset_exist(DIR + "/" + n)))
+# [AI] 끝

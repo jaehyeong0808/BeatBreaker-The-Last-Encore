@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, builtins
 # PIE: plays each anim in ANIMS on Leon for its length and records the lowest foot/toe height above the floor
 # (capsule bottom) - shows anims that hover (> ~3 cm) or sink. CMD start | stat
@@ -78,3 +79,4 @@ else:
     print("bones present:", [b for b in BONES if unreal.GameplayStatics.get_player_pawn(w, 0).get_component_by_class(unreal.SkeletalMeshComponent).get_bone_index(b) != -1])
     for c in B["res"]:
         print("%-40s lowest-foot min %6.1f  median %6.1f  max %6.1f" % (c["name"], c["min"], c.get("median", 0), c["max_low"]))
+# [AI] 끝

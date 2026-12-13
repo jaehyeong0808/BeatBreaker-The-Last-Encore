@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, math
 # (2026-12-13) Cutscene 07: main-stage reunion (flow file section 9), rebuilt from scratch.
 # Run order: mixamo07_import -> mixamo07_retarget -> cs07_anims -> sfx_cs07_make -> cs07_props -> this.  Re-runnable.
@@ -530,3 +531,4 @@ les.save_current_level()
 total = sum(l.get_editor_property("duration") for l in L)
 print("cutscene 07: %d lines / %d cues, %.1f s fixed" % (len(L), sum(len(l.get_editor_property("cues")) for l in L), total))
 print("L0 (%.0f,%.0f) L1 (%.0f,%.0f) K1 %s E1 %s screen (%.0f,%.0f,%.0f)" % (L0[0], L0[1], L1[0], L1[1], K1, E1, SCREEN.x, SCREEN.y, SCREEN.z))
+# [AI] 끝

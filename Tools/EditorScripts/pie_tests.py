@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 STEP = "__STEP__"
 ues = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem)
@@ -34,3 +35,4 @@ elif STEP == "climb_check":
     cm = pawn.get_component_by_class(unreal.CharacterMovementComponent)
     print("after push: (%.0f, %.0f, %.0f) velocity %s" % (l.x, l.y, l.z, cm.get_editor_property("velocity")))
     print("ON STAGE" if l.z > 170 and l.x > 8365 else "NOT ON STAGE")
+# [AI] 끝

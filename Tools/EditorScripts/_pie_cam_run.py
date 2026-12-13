@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 # During PIE: "x,y,z,pitch,yaw[,fov]" -> detach the player's camera and place it freely; "off" -> reattach to the spring arm
 import unreal
 ARG = "off"
@@ -15,3 +16,4 @@ else:
     cam.set_world_location_and_rotation(unreal.Vector(v[0], v[1], v[2]), unreal.Rotator(roll=0.0, pitch=v[3], yaw=v[4]), False, True)
     cam.set_editor_property("field_of_view", v[5] if len(v) > 5 else 85.0)
     print("cam at", ARG)
+# [AI] 끝

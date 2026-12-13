@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # Loudness per 4 bars from a downbeat (Blender python: ... --python loudness_bars.py -- file.wav BPM DOWNBEAT)
 import sys, wave
 import numpy as np
@@ -16,3 +17,4 @@ while t + 4 * bar < len(x) / sr:
     t += 4 * bar
 for i in range(0, len(line), 6):
     print("LOUD", "  ".join(line[i:i + 6]))
+# [AI] 끝

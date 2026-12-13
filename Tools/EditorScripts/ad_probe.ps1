@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 param([string]$Move = "1,0", [double]$Secs = 3.0)
 # Usage (PIE running): ad_probe.ps1 "1,0" 3  -> holds D (right) through Enhanced Input for 3 s and prints the log.
 $s = Split-Path $MyInvocation.MyCommand.Path
@@ -9,3 +10,4 @@ function Send-Probe($cmd) {
 Send-Probe "start"
 Start-Sleep -Seconds ([int][Math]::Ceiling($Secs + 1.5))
 Send-Probe "stat"
+# [AI] 끝

@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal
 # Debug: tempo of Hip_Hop_Dancing from head height and foot heights (autocorrelation peaks), 30 fps samples.
 opt = unreal.AnimPoseEvaluationOptions()
@@ -32,3 +33,4 @@ ac_peaks([v.z for v in data["RightHand"]], "rhand z")
 hz = [v.z for v in data["Head"]]
 mins = [round(i / FPS, 2) for i in range(2, len(hz) - 2) if hz[i] < hz[i - 1] and hz[i] <= hz[i + 1] and hz[i] < hz[i - 2] and hz[i] <= hz[i + 2]]
 print("head z minima", mins)
+# [AI] 끝

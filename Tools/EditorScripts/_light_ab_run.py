@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 # A/B scene captures with temporary light intensity multipliers (restored afterwards; nothing saved)
 # CONFIGS: {name: {light_label_prefix: multiplier}}   SHOTS: {shot: (x,y,z,pitch,yaw)}
 import unreal, json
@@ -40,3 +41,4 @@ finally:
         c.set_intensity(orig[l])
     eas.destroy_actor(cap)
     print("restored", len(lights), "lights")
+# [AI] 끝

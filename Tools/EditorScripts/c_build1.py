@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, random
 random.seed(7)
 LEVEL = "/Game/BeatBreaker/Maps/L_CD_Hall"
@@ -206,3 +207,4 @@ ps = eas.spawn_actor_from_class(unreal.PlayerStart, unreal.Vector(5800, 0, 120),
 ps.set_folder_path("C")
 les.save_current_level()
 print("seats", seats, "actors", len(eas.get_all_level_actors()))
+# [AI] 끝

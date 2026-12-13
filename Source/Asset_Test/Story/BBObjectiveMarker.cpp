@@ -1,3 +1,4 @@
+// [AI: Claude, ChatGPT] 시작 - 목표 위치 표시 액터 코드 초안 생성 후 팀원이 수정
 #include "Story/BBObjectiveMarker.h"
 
 #include "Story/BBStorySubsystem.h"
@@ -34,3 +35,4 @@ FVector ABBObjectiveMarker::GetMarkerLocation() const
 	}
 	return GetActorLocation();
 }
+// [AI] 끝

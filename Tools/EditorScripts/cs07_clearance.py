@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 import unreal, math
 # (2026-12-13, handover 59) "arms sink into the body" (user screenshots: Leon's open-hand question, Eve looking down, Leon
 # looking away, Eve's hand on her chest). The retargeted Mixamo motions were made for slimmer bodies than our characters
@@ -452,3 +453,4 @@ if not eal.does_directory_exist(OUT):
 for code, lst in CLIPS.items():
     for pth in lst:
         bake(pth, code)
+# [AI] 끝

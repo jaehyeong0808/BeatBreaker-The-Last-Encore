@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
 import unreal, math
 # Finale stage: floor height on a polar grid around Fight_Final (arena 600) -> where the stage top ends.
 les = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
@@ -41,3 +42,4 @@ for lab, a in acts.items():
     if abs(l.x - c.x) < 1500 and abs(l.y - c.y) < 1500 and isinstance(a, unreal.StaticMeshActor) and ("stage" in lab.lower() or "floor" in lab.lower() or "plat" in lab.lower()):
         o, e = a.get_actor_bounds(False)
         print(" mesh", lab, "centre", o, "extent", e)
+# [AI] 끝

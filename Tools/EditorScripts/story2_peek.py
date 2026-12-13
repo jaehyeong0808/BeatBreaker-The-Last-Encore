@@ -1,4 +1,5 @@
-﻿import unreal
+﻿# [AI: Claude, ChatGPT] 시작 - PIE 시험·장면 확인용 스크립트 초안 생성 후 팀원이 실행·검증
+import unreal
 eas = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
 for a in eas.get_all_level_actors():
     if a.get_actor_label() in ("Spot_RehearsalRobot", "Spot_ArchiveBadge", "Spot_ShortcutLocked"):
@@ -10,3 +11,4 @@ for a in eas.get_all_level_actors():
     if a.get_actor_label() == "MK_BB_LionFightStart":
         print("level of markers:", a.get_level().get_outer().get_name())
 
+# [AI] 끝

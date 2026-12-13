@@ -1,3 +1,4 @@
+# [AI: Claude, ChatGPT] 시작 - 에디터 자동화 스크립트(배치·임포트·설정) 초안 생성 후 팀원이 수정·검증
 # Blender headless (numpy): real punch hits for the fights (2026-12-06).
 # "C:\Program Files\Blender Foundation\Blender 4.5\blender.exe" -b --factory-startup --python Tools\ZoneA\sfx_punch_make.py -- <dir with impactPunch_*.wav> <out dir>
 # Source: Kenney "Impact Sounds" (CC0), impactPunch_heavy_000-004 / impactPunch_medium_000-004 (ogg -> wav with mp3_to_wav).
@@ -52,3 +53,4 @@ def make(path, out, heavy):
 for i in range(5):
     make(os.path.join(src, "impactPunch_heavy_%03d.wav" % i), os.path.join(dst, "SW_BB_PunchH_%d.wav" % i), True)
     make(os.path.join(src, "impactPunch_medium_%03d.wav" % i), os.path.join(dst, "SW_BB_PunchL_%d.wav" % i), False)
+# [AI] 끝
