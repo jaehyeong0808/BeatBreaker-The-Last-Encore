@@ -1,0 +1,13 @@
+# Unreal Engine build output and caches
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+.vs/
+*.sln
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
+*.pdb
+__pycache__/
